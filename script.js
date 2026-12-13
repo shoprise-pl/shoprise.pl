@@ -1,4 +1,4 @@
-/* Shoprise — czysty adres, menu mobilne, pasek szybkiego kontaktu i formularz (Formspree). */
+/* Shoprise — czysty adres, menu mobilne, pasek szybkiego kontaktu, zgoda na statystyki (Clarity) i formularz (Formspree). */
 (() => {
   /* ---------- Czysty adres ----------
      „Przejdź do treści” i „Na górę” prowadzą do #main: bez JS działają jak zwykła kotwica, z JS przewijamy
@@ -74,6 +74,56 @@
     });
     stops.forEach((el) => stopObserver.observe(el));
   }
+
+  /* ---------- Statystyki: Microsoft Clarity tylko za zgodą ----------
+     Bez zgody skrypt Clarity się nie wczytuje. Wybór zapisujemy w localStorage (sr_consent: yes/no),
+     żeby nie pytać przy każdej wizycie. „Ustawienia cookies” w stopce otwiera pasek ponownie.
+     Projekt Clarity: Shoprise (zsgoqmlztc). Polityka: /polityka-prywatnosci. */
+  const CLARITY_ID = 'zsgoqmlztc';
+  const CONSENT_KEY = 'sr_consent';
+  const getConsent = () => { try { return localStorage.getItem(CONSENT_KEY); } catch (err) { return null; } };
+  const saveConsent = (value) => { try { localStorage.setItem(CONSENT_KEY, value); } catch (err) { /* tryb prywatny */ } };
+  const loadClarity = () => {
+    if (window.clarity) return;
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+      t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(window, document, 'clarity', 'script', CLARITY_ID);
+    window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
+  };
+  if (getConsent() === 'yes') loadClarity();
+
+  let consentBar = null;
+  const openConsent = (moveFocus) => {
+    if (consentBar) { if (moveFocus) consentBar.querySelector('button').focus(); return; }
+    consentBar = document.createElement('section');
+    consentBar.className = 'consent';
+    consentBar.setAttribute('aria-labelledby', 'consent-title');
+    consentBar.innerHTML =
+      '<h2 class="consent-title" id="consent-title">Statystyki strony</h2>' +
+      '<p>Za Twoją zgodą włączymy Microsoft Clarity: mapy kliknięć i&nbsp;nagrania wizyt, bez treści formularza. ' +
+      '<a href="/polityka-prywatnosci">Polityka prywatności</a></p>' +
+      '<div class="consent-actions">' +
+      '<button type="button" class="btn btn-primary" data-consent="yes">Akceptuję</button>' +
+      '<button type="button" class="btn" data-consent="no">Odrzucam</button>' +
+      '</div>';
+    document.body.appendChild(consentBar);
+    consentBar.addEventListener('click', (e) => {
+      const choice = e.target.closest('[data-consent]');
+      if (!choice) return;
+      saveConsent(choice.dataset.consent);
+      if (choice.dataset.consent === 'yes') loadClarity();
+      else if (window.clarity) window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'denied' });
+      consentBar.remove();
+      consentBar = null;
+    });
+    if (moveFocus) consentBar.querySelector('button').focus();
+  };
+  if (!getConsent()) openConsent(false);
+  document.addEventListener('click', (e) => {
+    if (e.target.closest('[data-consent-open]')) openConsent(true);
+  });
 
   /* ---------- Formularz ---------- */
   const form = document.getElementById('contact-form');
@@ -164,6 +214,7 @@
       form.reset();
       button.textContent = 'Zapytanie wysłane';
       setStatus('ok', 'Dzięki, zapytanie dotarło. Odpiszemy w ciągu 24 godzin.');
+      if (window.clarity) window.clarity('event', 'zapytanie_wyslane');
     } catch (err) {
       button.disabled = false;
       button.textContent = buttonLabel;
