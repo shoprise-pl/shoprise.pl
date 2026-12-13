@@ -94,34 +94,38 @@
   };
   if (getConsent() === 'yes') loadClarity();
 
-  let consentBar = null;
-  const openConsent = (moveFocus) => {
-    if (consentBar) { if (moveFocus) consentBar.querySelector('button').focus(); return; }
-    consentBar = document.createElement('section');
-    consentBar.className = 'consent';
-    consentBar.setAttribute('aria-labelledby', 'consent-title');
-    consentBar.innerHTML =
-      '<h2 class="consent-title" id="consent-title">Pliki cookies</h2>' +
+  let consentBox = null;
+  const openConsent = () => {
+    if (consentBox) return;
+    consentBox = document.createElement('dialog');
+    consentBox.className = 'consent';
+    consentBox.setAttribute('aria-labelledby', 'consent-title');
+    consentBox.innerHTML =
+      '<h2 class="consent-title" id="consent-title" tabindex="-1">Pliki cookies</h2>' +
       '<p>Używamy plików cookies do statystyk odwiedzin. Szczegóły w&nbsp;<a href="/polityka-prywatnosci">polityce prywatności</a>.</p>' +
       '<div class="consent-actions">' +
       '<button type="button" class="btn btn-primary" data-consent="yes">Akceptuję</button>' +
       '<button type="button" class="btn" data-consent="no">Odrzucam</button>' +
       '</div>';
-    document.body.appendChild(consentBar);
-    consentBar.addEventListener('click', (e) => {
+    document.body.appendChild(consentBox);
+    const close = () => { consentBox.remove(); consentBox = null; };
+    consentBox.addEventListener('click', (e) => {
       const choice = e.target.closest('[data-consent]');
       if (!choice) return;
       saveConsent(choice.dataset.consent);
       if (choice.dataset.consent === 'yes') loadClarity();
       else if (window.clarity) window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'denied' });
-      consentBar.remove();
-      consentBar = null;
+      if (consentBox.open && consentBox.close) consentBox.close();
+      close();
     });
-    if (moveFocus) consentBar.querySelector('button').focus();
+    consentBox.addEventListener('cancel', () => close()); // Esc zamyka bez wyboru; okno wróci na następnej stronie
+    if (typeof consentBox.showModal === 'function') consentBox.showModal();
+    else consentBox.setAttribute('open', '');
+    consentBox.querySelector('.consent-title').focus();
   };
-  if (!getConsent()) openConsent(false);
+  if (!getConsent()) openConsent();
   document.addEventListener('click', (e) => {
-    if (e.target.closest('[data-consent-open]')) openConsent(true);
+    if (e.target.closest('[data-consent-open]')) openConsent();
   });
 
   /* ---------- Formularz ---------- */

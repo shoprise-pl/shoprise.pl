@@ -1632,31 +1632,33 @@ main > .section + .section { border-top: var(--line) solid var(--ink); }
   .btn:active, .direct a:active { transform: none; }
 }
 
-/* ---------- Zgoda na statystyki (Microsoft Clarity) ----------
-   Pasek pojawia się przy pierwszej wizycie i po kliknięciu „Ustawienia cookies” w stopce.
+/* ---------- Zgoda na cookies (Microsoft Clarity) ----------
+   Okno na środku ekranu (dialog), przy pierwszej wizycie i po „Ustawienia cookies” w stopce.
    Oba przyciski są tej samej wielkości: odmowa ma być tak samo łatwa jak zgoda. */
 .consent {
   position: fixed;
-  z-index: 60;
-  left: var(--gutter);
-  right: var(--gutter);
-  bottom: calc(1rem + env(safe-area-inset-bottom));
-  display: grid;
-  gap: 0.75rem;
-  max-width: 30rem;
-  padding: 1.1rem 1.2rem 1.25rem;
+  inset: 0;
+  margin: auto;
+  width: min(34rem, calc(100% - 2rem));
+  height: fit-content;
+  max-height: calc(100% - 2rem);
+  overflow: auto;
+  padding: clamp(1.5rem, 1.1rem + 1.6vw, 2.25rem);
   background: var(--paper);
   color: var(--ink);
   border: var(--line) solid var(--ink);
-  border-radius: var(--r);
-  box-shadow: var(--shadow);
-  font-size: var(--text-sm);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-lg);
+  font-size: var(--text-md);
   line-height: 1.55;
 }
-.consent-title { font-family: var(--font-display); font-size: 1.125rem; line-height: 1.2; letter-spacing: 0; }
+.consent[open] { display: grid; gap: 1rem; }
+.consent::backdrop { background: rgba(16, 33, 58, 0.6); }
+.consent-title { font-family: var(--font-display); font-size: clamp(1.6rem, 1.35rem + 1vw, 2.1rem); line-height: 1.1; letter-spacing: -0.01em; }
+.consent-title:focus { outline: none; }
 .consent a { font-weight: 650; color: inherit; text-decoration: underline; text-underline-offset: 0.18em; }
-.consent-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.25rem; }
-.consent-actions .btn { flex: 1 1 9rem; min-height: 2.875rem; }
+.consent-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: 0.4rem; }
+.consent-actions .btn { flex: 1 1 10rem; min-height: 3.5rem; font-size: 1.0625rem; }
 .footer-legal { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 1.25rem; }
 .footer-legal a, .link-btn { color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 0.18em; }
 .link-btn { padding: 0; border: 0; background: none; cursor: pointer; }
@@ -1670,8 +1672,4 @@ main > .section + .section { border-top: var(--line) solid var(--ink); }
   .hero { padding-top: clamp(2rem, 1.2rem + 2vw, 3rem); }
   .hero h1 { font-size: clamp(2.25rem, 9cqi, 4.25rem); }
   .hero-copy { gap: 1.2rem; }
-}
-@media (max-width: 47.99rem) {
-  .consent { left: 0.75rem; right: 0.75rem; bottom: calc(0.75rem + env(safe-area-inset-bottom)); padding: 0.95rem 1rem 1rem; gap: 0.6rem; }
-  .consent-actions .btn { flex-basis: 7rem; }
 }
