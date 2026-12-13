@@ -101,9 +101,8 @@
     consentBar.className = 'consent';
     consentBar.setAttribute('aria-labelledby', 'consent-title');
     consentBar.innerHTML =
-      '<h2 class="consent-title" id="consent-title">Statystyki strony</h2>' +
-      '<p>Za Twoją zgodą włączymy Microsoft Clarity: mapy kliknięć i&nbsp;nagrania wizyt, bez treści formularza. ' +
-      '<a href="/polityka-prywatnosci">Polityka prywatności</a></p>' +
+      '<h2 class="consent-title" id="consent-title">Pliki cookies</h2>' +
+      '<p>Używamy plików cookies do statystyk odwiedzin. Szczegóły w&nbsp;<a href="/polityka-prywatnosci">polityce prywatności</a>.</p>' +
       '<div class="consent-actions">' +
       '<button type="button" class="btn btn-primary" data-consent="yes">Akceptuję</button>' +
       '<button type="button" class="btn" data-consent="no">Odrzucam</button>' +
