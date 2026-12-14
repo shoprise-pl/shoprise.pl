@@ -502,3 +502,18 @@ h3 { font-size: clamp(1.2rem, 1.1rem + 0.45vw, 1.45rem); font-weight: 600; font-
 @media (max-width: 62rem) { .bento .b-cfg, .bento .b-receipt { grid-column: span 12; } }
 #proces { padding-block: clamp(2rem, 4vw, 4rem); }
 .bento .b-phone { grid-row: auto; max-height: 34rem; }
+/* ===== Paragon czytelny na ciemnym panelu, blog przed kontaktem, film 2x (14.12, 21:50) ===== */
+.paper { --dark: #0D1016; --dark-2: rgba(13, 16, 22, 0.66); color: #0D1016; }
+.paper a { color: #0D1016; }
+.slot { padding-bottom: 1.6rem; }
+.b-receipt { min-height: 0; }
+.belt-loop { -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); }
+@media (max-width: 40rem) { .belt-loop { width: 230%; margin-left: -118%; } }
+.blog-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: clamp(1.5rem, 3vw, 2.5rem); }
+.posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.9rem; }
+.post { display: grid; align-content: space-between; gap: 2.5rem; min-height: 13rem; padding: 1.7rem; text-decoration: none; color: var(--text); transition: transform 320ms var(--ease-out); }
+.post h3 { font-size: clamp(1.25rem, 1rem + 0.8vw, 1.6rem); line-height: 1.15; letter-spacing: -0.02em; }
+.post .more { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 580; color: var(--lilac); }
+@media (hover: hover) and (pointer: fine) { .post:hover { transform: translateY(-4px); } }
+.post:active { transform: scale(0.985); }
+@media (max-width: 56rem) { .posts { grid-template-columns: 1fr; } .post { min-height: 0; gap: 1.2rem; } }
