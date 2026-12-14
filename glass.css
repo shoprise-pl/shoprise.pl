@@ -523,3 +523,4 @@ h3 { font-size: clamp(1.2rem, 1.1rem + 0.45vw, 1.45rem); font-weight: 600; font-
 .ban-post .ban-copy h3 { font-size: clamp(1.25rem, 1rem + 0.8vw, 1.55rem); line-height: 1.15; }
 .ban-post .more { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 580; color: var(--lilac); }
 @media (hover: hover) and (pointer: fine) { .ban-post:hover { transform: translateY(-4px); } }
+.bento .b-shot { display: grid; grid-template-rows: auto 1fr; } .bento .b-shot img { height: 100%; object-fit: cover; object-position: 50% 0; }

@@ -2,7 +2,8 @@
    zapytanie idzie na ten sam adres co duży formularz kontaktowy (Formspree). */
 (() => {
   const ENDPOINT = 'https://formspree.io/f/mlgqnnkg';
-  const root = document.currentScript ? new URL('.', document.currentScript.src).pathname : '/';
+  const src = document.currentScript && document.currentScript.src;
+  const root = src ? new URL('.', src).pathname : '/';
   const btn = document.createElement('button');
   btn.className = 'chat-launch'; btn.type = 'button';
   btn.setAttribute('aria-label', 'Napisz do nas'); btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-controls', 'chat-panel');
