@@ -45,7 +45,7 @@ Kampanie Google Ads i Meta Ads, które sprowadzają klientów do sklepu.
 
 Działa szybko także na telefonie. AMOR meble: 99/100 w PageSpeed.
 
-[Jak to mierzymy ](<https://shoprise.pl/sklepy-internetowe#szybkosc>)
+[Jak to mierzymy ](<https://shoprise.pl/realizacje#wyniki>)
 
 Realizacja: sklep internetowy z meblami na Shopify
 
@@ -84,7 +84,7 @@ Dostępność
 Główna treść na telefonie
     **1,3** s
 
-Czas liczony na prawdziwych wizytach klientów. [Jak to mierzymy](<https://shoprise.pl/sklepy-internetowe#szybkosc>)
+Czas liczony na prawdziwych wizytach klientów. [Jak to mierzymy](<https://shoprise.pl/realizacje#wyniki>)
 
 ### Konfigurator łóżka
 

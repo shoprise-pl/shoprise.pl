@@ -95,3 +95,19 @@ img { border-color: transparent !important; }
 .stairs li, .stairs > * { color: #fff; }
 .stairs-arrow { color: #CBBDFF; stroke: #CBBDFF; }
 .principle { grid-template-columns: minmax(0, 1fr) !important; }
+
+/* Krótsze podstrony: ciaśniejszy rytm, jedno tło */
+:root { --section: clamp(2.75rem, 2rem + 2.6vw, 4.5rem); }
+.page-head { padding-block: clamp(1.5rem, 1rem + 2vw, 3rem) clamp(1.25rem, 1rem + 1.5vw, 2.5rem) !important; }
+.section-sky, .section-mint, .section-ink { background: transparent !important; border-block: 0 !important; }
+.section-head { margin-bottom: clamp(1.25rem, 1rem + 1vw, 2rem) !important; }
+.section-banner { padding-block: clamp(1.5rem, 1rem + 2vw, 3rem) !important; }
+.teaser-shot { padding: 1rem !important; display: grid; place-items: center; }
+.teaser-shot img { width: 100%; height: auto; border-radius: 0.75rem; }
+.checklist { gap: 0.5rem !important; }
+.checklist li { padding-left: 1.6rem !important; }
+.checklist li::before { border: 0 !important; width: 1rem !important; height: 1rem !important; top: 0.25em !important; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23CBBDFF' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / contain no-repeat !important; }
+.page-head h1 { font-size: clamp(2rem, 1.4rem + 2.4vw, 3.25rem) !important; max-width: 20ch; }
+.page-head-copy { gap: 0.9rem !important; }
+.page-head .hero-actions { flex-wrap: wrap; align-items: center; }
+.case-tags { display: none !important; }
