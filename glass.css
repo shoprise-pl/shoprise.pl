@@ -407,7 +407,7 @@ h3 { font-size: clamp(1.2rem, 1.1rem + 0.45vw, 1.45rem); font-weight: 600; font-
 
 @media (min-width: 56rem) and (prefers-reduced-motion: no-preference) {
   .kasa { height: 420vh; }
-  .kasa-pin { position: sticky; top: 0; height: 100vh; min-height: 40rem; overflow: clip; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; padding-top: clamp(6rem, 12vh, 8.5rem); }
+  .kasa-pin { background: var(--ink); position: sticky; top: 0; height: 100vh; min-height: 40rem; overflow: clip; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; padding-top: clamp(6rem, 12vh, 8.5rem); }
   .belt { align-self: center; min-width: 0; }
   .belt .belt-track { --w: 27rem; padding-inline: calc(50vw - var(--w) / 2); will-change: transform; transform: translate3d(calc(var(--x, 0) * 1px), 0, 0); }
   .item { width: var(--w); grid-template-rows: 19rem auto; }
@@ -457,3 +457,4 @@ h3 { font-size: clamp(1.2rem, 1.1rem + 0.45vw, 1.45rem); font-weight: 600; font-
 
 .cta-logo { width: 7rem; height: 7rem; filter: drop-shadow(0 22px 26px rgba(0, 0, 0, 0.55)); animation: bob 5.5s var(--ease-in-out) infinite alternate; }
 @media (prefers-reduced-motion: reduce) { .hero-belt, .paper { transform: none; transition: none; } .hero-belt::after, .cta-logo { animation: none; } }
+@media (max-width: 55.99rem), (prefers-reduced-motion: reduce) { .kasa-pin { background: var(--ink); isolation: isolate; } }
