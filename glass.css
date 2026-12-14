@@ -517,3 +517,9 @@ h3 { font-size: clamp(1.2rem, 1.1rem + 0.45vw, 1.45rem); font-weight: 600; font-
 @media (hover: hover) and (pointer: fine) { .post:hover { transform: translateY(-4px); } }
 .post:active { transform: scale(0.985); }
 @media (max-width: 56rem) { .posts { grid-template-columns: 1fr; } .post { min-height: 0; gap: 1.2rem; } }
+.ban-post { text-decoration: none; color: var(--text); min-height: 24rem; transition: transform 320ms var(--ease-out); }
+.ban-post img { height: 58%; top: 2%; object-fit: contain; }
+.ban-post::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, #000 34%, transparent 58%); }
+.ban-post .ban-copy h3 { font-size: clamp(1.25rem, 1rem + 0.8vw, 1.55rem); line-height: 1.15; }
+.ban-post .more { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 580; color: var(--lilac); }
+@media (hover: hover) and (pointer: fine) { .ban-post:hover { transform: translateY(-4px); } }

@@ -1,0 +1,74 @@
+/* Shoprise — szara skóra podstron (14.12.2026). Ładowana po styles.css: te same znaczniki, nowe kolory i powierzchnie.
+   Jedno grafitowe tło, panele o ton jaśniejsze, cienka jasna krawędź zamiast grubych obrysów i twardych cieni, fiolet jako akcent. */
+:root {
+  --ink: #F4F4F4; --ink-soft: rgba(244, 244, 244, 0.64); --paper: #1A1A1A;
+  --yellow: #6F4BF2; --yellow-soft: #212121; --sky: #2B2540; --sky-soft: #212121; --lilac: #2A2540; --coral: #2E2350; --mint: #222222;
+  --ramp-1: #6F4BF2; --ramp-2: #5B3FC6; --ramp-3: #46349A; --ramp-4: #33296F;
+  --ok-bg: #1F3329; --ok-ink: #A9EBCB; --err-bg: #3A2220; --err-ink: #FFB4A6;
+  --line: 1px; --line-sm: 1px; --shadow-sm: none; --shadow: none; --shadow-lg: none;
+  --r-sm: 14px; --r: 20px; --r-lg: 28px;
+  --dots: radial-gradient(rgba(255, 255, 255, 0.05) 1.3px, transparent 1.6px);
+  --edge: rgba(255, 255, 255, 0.09); --panel: #212121; --panel-2: #272727; --fur: #6F4BF2; --accent: #CBBDFF;
+  color-scheme: dark;
+}
+html { background: #1A1A1A; }
+body { background: #1A1A1A; color: var(--ink); }
+.site-header, main *, .site-footer, .site-footer *, .quick-bar, .quick-bar *, .consent, .consent * { box-shadow: none !important; border-color: var(--edge) !important; }
+a { color: inherit; }
+main a:not(.btn):not(.more) { text-decoration-color: rgba(203, 189, 255, 0.6); }
+::selection { background: #6F4BF2; color: #fff; }
+:focus-visible { outline-color: var(--accent) !important; }
+
+/* nagłówek: szkło */
+.site-header { background: rgba(26, 26, 26, 0.72); -webkit-backdrop-filter: blur(20px) saturate(1.4); backdrop-filter: blur(20px) saturate(1.4); border-bottom: 1px solid var(--edge) !important; }
+.brand { display: inline-flex; align-items: center; gap: 0.6rem; text-decoration: none; color: var(--ink); }
+.brand img { width: 2.4rem; height: 2.4rem; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.45)); }
+.brand span { font-size: 1.3rem; font-weight: 700; font-stretch: 112%; letter-spacing: -0.035em; line-height: 1; }
+.footer-logo.brand img { width: 3.6rem; height: 3.6rem; } .footer-logo.brand span { font-size: 1.9rem; }
+.nav-list a:not(.btn) { color: var(--ink-soft); }
+.nav-list a:not(.btn):hover, .nav-list a[aria-current="page"] { color: var(--ink); background: rgba(255, 255, 255, 0.06); }
+.menu-toggle { background: rgba(255, 255, 255, 0.07); color: var(--ink); }
+.js .site-header[data-menu="open"] .site-nav { background: #1A1A1A; }
+
+/* przyciski: pigułki */
+.btn { border-radius: 999px; border: 0 !important; background: rgba(255, 255, 255, 0.08); color: var(--ink); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12) !important; padding-inline: 1.4rem; transition: transform 160ms var(--ease-out), background-color 160ms ease-out; }
+.btn:hover { transform: none; background: rgba(255, 255, 255, 0.13); }
+.btn:active { transform: scale(0.97); }
+.btn-primary, .btn-dark { background: #fff; color: #141414; box-shadow: 0 18px 44px -18px rgba(143, 116, 255, 0.6) !important; }
+.btn-primary:hover, .btn-dark:hover { background: #ECE8FF; }
+
+/* powierzchnie */
+.card, .footer-card, .metric, .faq details, .compare-col, .callout, .package, .offer, .step, .feature, .principle, .verdict, .window, .toc, table, .table-wrap, .post-card, .note, blockquote { background: linear-gradient(180deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.025)) !important; border: 0 !important; box-shadow: inset 0 0 0 1px var(--edge) !important; }
+.section-soft, .section-banner, .page-head, .hero { background: transparent !important; }
+.section-soft { background: var(--panel) !important; border-block: 1px solid var(--edge) !important; }
+.banner { background: #000 !important; color: var(--ink); box-shadow: inset 0 0 0 1px var(--edge) !important; border: 0 !important; background-image: radial-gradient(60% 80% at 80% 30%, rgba(124, 84, 240, 0.4), transparent 70%) !important; }
+.sticker { background: rgba(214, 173, 242, 0.14) !important; color: #E3C8F7 !important; box-shadow: inset 0 0 0 1px rgba(214, 173, 242, 0.25) !important; border: 0 !important; transform: none !important; border-radius: 999px; }
+.icon-tile { background: rgba(111, 75, 242, 0.2) !important; color: #CBBDFF !important; border: 0 !important; border-radius: 14px; transform: none !important; }
+.burst, .banner-burst, .hero-burst { display: none !important; }
+.metric-value, .big, .price { color: var(--ink); }
+.faq summary::after { color: var(--accent); }
+.breadcrumb, .breadcrumb a, .post-meta, .metric-note, .metric-norm, .meta { color: var(--ink-soft) !important; }
+.more { color: var(--accent) !important; }
+mark, .hl { background: rgba(111, 75, 242, 0.35); color: inherit; }
+hr { border-color: var(--edge); }
+th { background: rgba(255, 255, 255, 0.05) !important; }
+code, kbd, pre { background: rgba(255, 255, 255, 0.07) !important; color: var(--ink); }
+input, textarea, select { background: rgba(0, 0, 0, 0.35) !important; color: var(--ink) !important; border: 0 !important; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12) !important; border-radius: 14px !important; }
+input::placeholder, textarea::placeholder { color: rgba(244, 244, 244, 0.4); }
+.window-bar { background: rgba(255, 255, 255, 0.04) !important; } .window-url { background: rgba(255, 255, 255, 0.06) !important; color: var(--ink-soft) !important; }
+.window-dots i, .window-dots span { background: rgba(255, 255, 255, 0.2) !important; }
+img { border-color: transparent !important; }
+
+/* okładki wpisów: przedmiot na czarnym zamiast kolorowego pola z napisem */
+.post-cover { position: relative; background: #000 !important; overflow: hidden; min-height: 11rem; border: 0 !important; border-radius: 16px; background-image: radial-gradient(60% 70% at 50% 45%, rgba(124, 84, 240, 0.4), transparent 70%) !important; }
+.post-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; mix-blend-mode: lighten; padding: 0.6rem; }
+.post-cover-word, .post-cover .icon-tile { display: none !important; }
+.post-card { overflow: hidden; }
+.post-card h2 a, .post-card h3 a { text-decoration: none; }
+
+/* stopka i pasek szybkiego kontaktu */
+.site-footer { background: #141414 !important; border-top: 1px solid var(--edge) !important; color: var(--ink); }
+.quick-bar { background: rgba(26, 26, 26, 0.86) !important; -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); border-top: 1px solid var(--edge) !important; }
+.to-top { background: rgba(255, 255, 255, 0.08) !important; color: var(--ink) !important; border-radius: 999px; }
+.consent { background: #212121 !important; color: var(--ink); }
+@media (prefers-reduced-transparency: reduce) { .site-header, .quick-bar { background: #1A1A1A !important; } }
