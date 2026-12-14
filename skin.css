@@ -111,3 +111,5 @@ img { border-color: transparent !important; }
 .page-head-copy { gap: 0.9rem !important; }
 .page-head .hero-actions { flex-wrap: wrap; align-items: center; }
 .case-tags { display: none !important; }
+.head-shot { animation: none !important; }
+.quick-bar { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; background: rgba(26, 26, 26, 0.96) !important; }
