@@ -5,6 +5,7 @@
   const src = document.currentScript && document.currentScript.src;
   const root = src ? new URL('.', src).pathname : '/';
   const ICON = root + 'assets/futro/dymek-192.webp';
+  const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = root + 'chat.css?v=20261214-3'; document.head.appendChild(css);
   const btn = document.createElement('button');
   btn.className = 'chat-launch'; btn.type = 'button';
   btn.setAttribute('aria-label', 'Napisz do nas'); btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-controls', 'chat-panel');

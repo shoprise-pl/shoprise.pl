@@ -81,8 +81,8 @@ h3 { font-size: clamp(1.2rem, 1.1rem + 0.45vw, 1.45rem); font-weight: 600; font-
 @media (hover: hover) and (pointer: fine) {
   .btn:hover { background: rgba(255, 255, 255, 0.13); }
   .btn-primary:hover { background: #fff; box-shadow: inset 0 -2px 0 rgba(13, 16, 22, 0.08), 0 0 0 1px #fff, 0 22px 54px -16px rgba(143, 116, 255, 0.95); }
-  .sheet .btn:hover { background: #fff; }
-  .sheet .btn-primary:hover { background: #5B36E0; }
+  .sheet .btn:hover { background: rgba(255, 255, 255, 0.14); }
+  .sheet .btn-primary:hover { background: #ECE8FF; }
   .btn:hover .ic-move { transform: translateX(3px); }
 }
 

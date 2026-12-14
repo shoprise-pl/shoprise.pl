@@ -79,3 +79,19 @@ img { border-color: transparent !important; }
 .head-obj { position: absolute; right: 0; top: 50%; width: min(24rem, 34%); height: auto; transform: translateY(-50%); mix-blend-mode: lighten; pointer-events: none; }
 .post-head .page-head-copy { position: relative; z-index: 1; max-width: 62%; }
 @media (max-width: 61.99rem) { .head-obj { position: static; transform: none; width: min(15rem, 60%); margin: 0 0 0.5rem -1rem; display: block; } .post-head .page-head-copy { max-width: none; } }
+/* podstrony bliżej strony głównej: bez rysowanych kafelków z ikonami, przedmiot w nagłówku, większe czarne banery */
+.icon-tile { display: none !important; }
+.head-shot { width: min(26rem, 100%); height: auto; mix-blend-mode: lighten; justify-self: end; animation: head-float 6.5s ease-in-out infinite alternate; }
+@keyframes head-float { from { transform: translateY(-1.5%) rotate(-1deg); } to { transform: translateY(2%) rotate(1.2deg); } }
+@media (max-width: 61.99rem) { .head-shot { width: min(15rem, 62%); justify-self: start; margin-left: -1rem; } }
+@media (prefers-reduced-motion: reduce) { .head-shot { animation: none; } }
+.page-head { padding-block: clamp(2.5rem, 2rem + 3vw, 5rem); }
+.page-head h1 { letter-spacing: -0.035em; }
+.banner { border-radius: 28px; }
+.checklist li::before, .checklist .ic { color: #CBBDFF; }
+.section-ink { background: #141414 !important; color: #F4F4F4 !important; border-block: 1px solid var(--edge); }
+.section-ink h2, .section-ink h3, .section-ink p, .section-ink li { color: #F4F4F4; }
+.section-ink .section-head p { color: rgba(244, 244, 244, 0.64); }
+.stairs li, .stairs > * { color: #fff; }
+.stairs-arrow { color: #CBBDFF; stroke: #CBBDFF; }
+.principle { grid-template-columns: minmax(0, 1fr) !important; }

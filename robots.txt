@@ -1,4 +1,19 @@
+# Shoprise: wszystkie roboty wyszukiwarek i asystentów AI mogą czytać całą stronę.
+# Przewodnik dla asystentów AI: https://shoprise.pl/llms.txt (wersje tekstowe stron w katalogu /md/)
 User-agent: *
+Allow: /
+
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: bingbot
 Allow: /
 
 Sitemap: https://shoprise.pl/sitemap.xml
