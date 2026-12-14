@@ -14,41 +14,14 @@
   const pinned = window.matchMedia('(min-width: 56rem) and (prefers-reduced-motion: no-preference)');
   let onIdx = -1;
 
-  /* Jeden odczyt przewinięcia na klatkę: nagłówek, okno w hero i lekka paralaksa */
-  let ticking = false;
-  const frame = () => {
-    ticking = false;
-    const y = window.scrollY;
-    if (header) header.dataset.scrolled = String(y > 24);
-    if (reduce) return;
-    const vh = window.innerHeight;
-    /* Taśma: przewinięcie sekcji zamienia się w przesuw przedmiotów; ten na środku jest „zeskanowany” */
-    if (track && pinned.matches) {
-      const r = kasa.getBoundingClientRect();
-      const p = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - vh)));
-      const step = items[0].offsetWidth;
-      const x = -p * step * (items.length - 1);
-      track.style.setProperty('--x', x.toFixed(1));
-      if (rubber) rubber.style.setProperty('--x', x.toFixed(1));
-      const idx = Math.round(p * (items.length - 1));
-      if (idx !== onIdx) { items.forEach((el, i) => el.classList.toggle('on', i === idx)); onIdx = idx; }
-    }
-    if (win && stage) {
-      const r = stage.getBoundingClientRect();
-      const p = Math.min(1, Math.max(0, (vh - r.top) / (vh * 0.85)));
-      win.style.setProperty('--p', p.toFixed(3));
-    }
-    for (const el of drift) {
-      const r = el.getBoundingClientRect();
-      if (r.bottom < -200 || r.top > vh + 200) continue;
-      const mid = (r.top + r.height / 2 - vh / 2) / vh;
-      el.style.setProperty('--py', (mid * Number(el.dataset.drift)).toFixed(1));
-    }
+  /* Nagłówek: stan zmienia się tylko przy przekroczeniu progu, bez pracy na każdej klatce */
+  let scrolled = null;
+  const onScroll = () => {
+    const now = window.scrollY > 24;
+    if (now !== scrolled && header) { scrolled = now; header.dataset.scrolled = String(now); }
   };
-  const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } };
   window.addEventListener('scroll', onScroll, { passive: true });
-  window.addEventListener('resize', onScroll, { passive: true });
-  frame();
+  onScroll();
 
   /* Wejścia: element dostaje .in, gdy wjedzie na ekran; liczniki ruszają razem z nim */
   const count = (el) => {
@@ -107,14 +80,8 @@
     ['pointerdown', 'touchstart', 'scroll', 'keydown'].forEach((ev) => window.addEventListener(ev, go, { once: true, passive: true }));
   }
 
-  /* Odblask na szkle idzie za kursorem (tylko mysz) */
-  if (fine) {
-    document.addEventListener('pointermove', (e) => {
-      const g = e.target.closest && e.target.closest('.glass');
-      if (!g) return;
-      const r = g.getBoundingClientRect();
-      g.style.setProperty('--mx', (e.clientX - r.left).toFixed(0) + 'px');
-      g.style.setProperty('--my', (e.clientY - r.top).toFixed(0) + 'px');
-    }, { passive: true });
+  /* Film gra tylko wtedy, gdy go widać */
+  if (loop && !reduce && 'IntersectionObserver' in window) {
+    new IntersectionObserver((es) => { es.forEach((e) => { if (e.isIntersecting) { const p = loop.play(); if (p && p.catch) p.catch(() => {}); } else loop.pause(); }); }, { rootMargin: '120px' }).observe(loop);
   }
 })();
