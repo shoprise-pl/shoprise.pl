@@ -97,6 +97,15 @@
   /* Film z taśmą: przy ograniczonym ruchu stoi na pierwszej klatce */
   const loop = document.querySelector('.belt-loop');
   if (loop && reduce) { loop.removeAttribute('autoplay'); loop.pause(); }
+  else if (loop) {
+    loop.muted = true; loop.defaultMuted = true; loop.playsInline = true;
+    const go = () => { if (loop.paused) { const p = loop.play(); if (p && p.catch) p.catch(() => {}); } };
+    go();
+    ['loadeddata', 'canplay'].forEach((ev) => loop.addEventListener(ev, go));
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) go(); });
+    window.addEventListener('pageshow', go);
+    ['pointerdown', 'touchstart', 'scroll', 'keydown'].forEach((ev) => window.addEventListener(ev, go, { once: true, passive: true }));
+  }
 
   /* Odblask na szkle idzie za kursorem (tylko mysz) */
   if (fine) {
