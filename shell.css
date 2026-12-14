@@ -95,3 +95,5 @@ body { color: var(--text); text-rendering: optimizeLegibility; }
 .nav-list { padding: 0 !important; }
 .table-wrap { margin-inline: 0 !important; max-width: 100% !important; overflow-x: auto !important; }
 .table-wrap { width: 100%; max-width: calc(100vw - 2 * var(--gutter)) !important; }
+main .btn { max-width: 100%; white-space: normal !important; text-align: center; line-height: 1.2 !important; padding-block: 0.7rem !important; }
+.callout, .callout > * { min-width: 0; max-width: 100%; }
