@@ -4,10 +4,11 @@
   const ENDPOINT = 'https://formspree.io/f/mlgqnnkg';
   const src = document.currentScript && document.currentScript.src;
   const root = src ? new URL('.', src).pathname : '/';
+  const ICON = root + 'assets/futro/dymek-192.webp';
   const btn = document.createElement('button');
   btn.className = 'chat-launch'; btn.type = 'button';
   btn.setAttribute('aria-label', 'Napisz do nas'); btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-controls', 'chat-panel');
-  btn.innerHTML = '<img src="' + root + 'assets/futro/dymek-192.webp" alt="" width="68" height="68">';
+  btn.innerHTML = '<img src="' + ICON + '" alt="" width="68" height="68">';
   const panel = document.createElement('div');
   panel.className = 'chat-panel'; panel.id = 'chat-panel'; panel.hidden = true;
   panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-labelledby', 'chat-title');

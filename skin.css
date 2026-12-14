@@ -72,3 +72,5 @@ img { border-color: transparent !important; }
 .to-top { background: rgba(255, 255, 255, 0.08) !important; color: var(--ink) !important; border-radius: 999px; }
 .consent { background: #212121 !important; color: var(--ink); }
 @media (prefers-reduced-transparency: reduce) { .site-header, .quick-bar { background: #1A1A1A !important; } }
+/* naklejki bez pigułek: zwykły, cichy tekst */
+.sticker { background: none !important; box-shadow: none !important; padding: 0 !important; border-radius: 0; color: var(--ink-soft) !important; font-weight: 520; letter-spacing: 0; text-transform: none; }

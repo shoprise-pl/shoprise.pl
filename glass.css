@@ -524,3 +524,7 @@ h3 { font-size: clamp(1.2rem, 1.1rem + 0.45vw, 1.45rem); font-weight: 600; font-
 .ban-post .more { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 580; color: var(--lilac); }
 @media (hover: hover) and (pointer: fine) { .ban-post:hover { transform: translateY(-4px); } }
 .bento .b-shot { display: grid; grid-template-rows: auto 1fr; } .bento .b-shot img { height: 100%; object-fit: cover; object-position: 50% 0; }
+/* bez pigułek: rodzaj realizacji zwykłym tekstem; nagłówek FAQ jedzie z przewijaniem */
+.kind { margin: 0 0 0.9rem; font-size: 1rem; font-weight: 520; color: var(--text-2); }
+@media (min-width: 58.01rem) { #faq .section-head { position: sticky; top: 7.5rem; align-self: start; } }
+.hero-copy { gap: 1.3rem; }

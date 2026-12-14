@@ -75,24 +75,30 @@
     stops.forEach((el) => stopObserver.observe(el));
   }
 
-  /* ---------- Statystyki: Microsoft Clarity tylko za zgodą ----------
-     Bez zgody skrypt Clarity się nie wczytuje. Wybór zapisujemy w localStorage (sr_consent: yes/no),
-     żeby nie pytać przy każdej wizycie. „Ustawienia cookies” w stopce otwiera pasek ponownie.
+  /* ---------- Statystyki: Microsoft Clarity ----------
+     Clarity wczytuje się u każdego, ale bez zgody działa bez plików cookies (sygnał consentv2: denied):
+     każda odsłona dostaje wtedy własny identyfikator i nic nie jest zapisywane w przeglądarce.
+     Po „Akceptuję” przechodzi w pełny tryb z cookies. Wybór zapisujemy w localStorage (sr_consent: yes/no),
+     żeby nie pytać przy każdej wizycie. „Ustawienia cookies” w stopce otwiera okno ponownie.
      Projekt Clarity: Shoprise (zsgoqmlztc). Polityka: /polityka-prywatnosci. */
   const CLARITY_ID = 'zsgoqmlztc';
   const CONSENT_KEY = 'sr_consent';
   const getConsent = () => { try { return localStorage.getItem(CONSENT_KEY); } catch (err) { return null; } };
   const saveConsent = (value) => { try { localStorage.setItem(CONSENT_KEY, value); } catch (err) { /* tryb prywatny */ } };
-  const loadClarity = () => {
-    if (window.clarity) return;
-    (function (c, l, a, r, i, t, y) {
-      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
-      t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
-      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
-    })(window, document, 'clarity', 'script', CLARITY_ID);
-    window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
+  const tellClarity = (granted) => {
+    window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: granted ? 'granted' : 'denied' });
   };
-  if (getConsent() === 'yes') loadClarity();
+  const loadClarity = (granted) => {
+    if (!window.clarity) {
+      (function (c, l, a, r, i, t, y) {
+        c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+        t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+        y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+      })(window, document, 'clarity', 'script', CLARITY_ID);
+    }
+    tellClarity(granted);
+  };
+  loadClarity(getConsent() === 'yes');
 
   let consentBox = null;
   const openConsent = () => {
@@ -113,8 +119,7 @@
       const choice = e.target.closest('[data-consent]');
       if (!choice) return;
       saveConsent(choice.dataset.consent);
-      if (choice.dataset.consent === 'yes') loadClarity();
-      else if (window.clarity) window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'denied' });
+      loadClarity(choice.dataset.consent === 'yes');
       if (consentBox.open && consentBox.close) consentBox.close();
       close();
     });
