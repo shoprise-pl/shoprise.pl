@@ -13,7 +13,8 @@
 <link rel="preload" href="/fonts/archivo-display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css?v=20261213-2">
-<link rel="stylesheet" href="/skin.css?v=20261214-8">
+<link rel="stylesheet" href="/skin.css?v=20261214-9">
+<link rel="stylesheet" href="/shell.css?v=20261214-1">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -47,8 +48,8 @@
 
 <a class="skip-link" href="#main">Przejdź do treści</a>
 
-<header class="site-header" data-menu="closed">
-  <div class="wrap">
+<header class="site-header" data-menu="closed" data-scrolled="false">
+  <div class="bar">
     <a class="brand" href="/" aria-label="Shoprise, strona główna"><img src="/assets/futro/logo-s-96.webp" alt="" width="40" height="40"><span>Shoprise</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-icon" aria-hidden="true"></span><span class="menu-toggle-label">Menu</span></button>
     <nav class="site-nav" id="site-nav" aria-label="Główna">
@@ -61,7 +62,7 @@
         <li><a href="/blog/">Blog</a></li>
         <li><a href="/#wycena">Cena</a></li>
         <li><a href="/#faq">FAQ</a></li>
-        <li class="nav-cta"><a class="btn btn-primary" href="/#kontakt">Bezpłatna wycena</a></li>
+        <li class="nav-cta"><a class="btn btn-primary btn-sm" href="/#kontakt">Bezpłatna wycena</a></li>
       </ul>
     </nav>
   </div>
@@ -73,7 +74,7 @@
     <h1>Nie ma takiej strony</h1>
     <p class="lead">Link mógł się zmienić albo zawierać literówkę. Te strony na pewno działają:</p>
     <ul class="not-found-links" role="list">
-      <li><a class="btn btn-dark" href="/">Strona główna</a></li>
+      <li><a class="btn btn-primary" href="/">Strona główna</a></li>
       <li><a class="btn" href="/sklepy-internetowe">Sklepy internetowe</a></li>
       <li><a class="btn" href="/strony-internetowe">Strony internetowe</a></li>
       <li><a class="btn" href="/realizacje">Realizacje</a></li>
@@ -89,11 +90,11 @@
         <a class="footer-logo brand" href="/" aria-label="Shoprise, strona główna"><img src="/assets/futro/logo-s-192.webp" alt="" width="64" height="64" loading="lazy"><span>Shoprise</span></a>
         <p>Sklepy internetowe na Shopify i&nbsp;Shoperze, strony internetowe dla firm oraz kampanie Google Ads i&nbsp;Meta Ads. Z&nbsp;okolic Wieruszowa, dla firm z&nbsp;całej Polski.</p>
       </div>
-      <a class="btn btn-dark btn-lg" href="/#kontakt">Poproś o&nbsp;bezpłatną wycenę <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-primary" href="/#kontakt">Poproś o&nbsp;bezpłatną wycenę <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
     <div class="footer-grid">
       <nav class="footer-card" aria-labelledby="footer-oferta">
-        <h2 class="footer-title" id="footer-oferta" style="--tag:var(--sky)">Oferta</h2>
+        <h2 class="footer-title" id="footer-oferta">Oferta</h2>
         <ul role="list">
           <li><a href="/sklepy-internetowe">Sklepy internetowe</a></li>
           <li><a href="/strony-internetowe">Strony internetowe</a></li>
@@ -104,7 +105,7 @@
         </ul>
       </nav>
       <nav class="footer-card" aria-labelledby="footer-info">
-        <h2 class="footer-title" id="footer-info" style="--tag:var(--mint)">Informacje</h2>
+        <h2 class="footer-title" id="footer-info">Informacje</h2>
         <ul role="list">
           <li><a href="/realizacje">Realizacje</a></li>
           <li><a href="/blog/">Blog</a></li>
@@ -115,7 +116,7 @@
         </ul>
       </nav>
       <div class="footer-card">
-        <h2 class="footer-title" id="footer-kontakt" style="--tag:var(--lilac)">Kontakt</h2>
+        <h2 class="footer-title" id="footer-kontakt">Kontakt</h2>
         <ul role="list" aria-labelledby="footer-kontakt">
           <li><a href="mailto:biuro@shoprise.pl">biuro@shoprise.pl</a></li>
           <li><a href="tel:+48730329052">+48&nbsp;730&nbsp;329&nbsp;052</a></li>
@@ -135,7 +136,7 @@
   <a class="btn btn-primary" href="/#kontakt">Bezpłatna wycena</a>
 </nav>
 
-<script src="/script.js?v=20261214-1" defer></script>
+<script src="/script.js?v=20261214-2" defer></script>
 <script src="/chat.js?v=20261214-4" defer></script>
 </body>
 </html>

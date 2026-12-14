@@ -24,6 +24,11 @@
   /* ---------- Menu ---------- */
   const header = document.querySelector('.site-header');
   const toggle = document.querySelector('.menu-toggle');
+  if (header && header.hasAttribute('data-scrolled')) {
+    let was = null;
+    const mark = () => { const now = window.scrollY > 24; if (now !== was) { was = now; header.dataset.scrolled = String(now); } };
+    window.addEventListener('scroll', mark, { passive: true }); mark();
+  }
   const nav = document.getElementById('site-nav');
 
   if (header && toggle && nav) {

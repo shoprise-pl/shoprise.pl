@@ -28,7 +28,8 @@
 <link rel="preload" href="fonts/archivo-display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css?v=20261213-2">
-<link rel="stylesheet" href="skin.css?v=20261214-8">
+<link rel="stylesheet" href="skin.css?v=20261214-9">
+<link rel="stylesheet" href="shell.css?v=20261214-1">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {
@@ -85,8 +86,8 @@
 
 <a class="skip-link" href="#main">Przejdź do treści</a>
 
-<header class="site-header" data-menu="closed">
-  <div class="wrap">
+<header class="site-header" data-menu="closed" data-scrolled="false">
+  <div class="bar">
     <a class="brand" href="./" aria-label="Shoprise, strona główna"><img src="assets/futro/logo-s-96.webp" alt="" width="40" height="40"><span>Shoprise</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-icon" aria-hidden="true"></span><span class="menu-toggle-label">Menu</span></button>
     <nav class="site-nav" id="site-nav" aria-label="Główna">
@@ -99,7 +100,7 @@
         <li><a href="blog/">Blog</a></li>
         <li><a href="./#wycena">Cena</a></li>
         <li><a href="./#faq">FAQ</a></li>
-        <li class="nav-cta"><a class="btn btn-primary" href="./#kontakt">Bezpłatna wycena</a></li>
+        <li class="nav-cta"><a class="btn btn-primary btn-sm" href="./#kontakt">Bezpłatna wycena</a></li>
       </ul>
     </nav>
   </div>
@@ -120,7 +121,7 @@
         <h1 id="page-title">Agencja Shopify</h1>
         <p class="lead">Budujemy sklepy na Shopify pod Twój asortyment: z&nbsp;płatnościami, dostawami i&nbsp;panelem, który obsłużysz sam. Jeśli chcesz, od startu prowadzimy też kampanie Google Ads i&nbsp;Meta Ads, a&nbsp;gdy sprzedaż w&nbsp;Polsce działa, pomagamy wejść na rynki zagraniczne.</p>
         <div class="hero-actions">
-          <a class="btn btn-dark btn-lg" href="./?pakiet=Sklep%20na%20Shopify#kontakt">Poproś o&nbsp;bezpłatną wycenę <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-primary btn-lg" href="./?pakiet=Sklep%20na%20Shopify#kontakt">Poproś o&nbsp;bezpłatną wycenę <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="btn btn-lg" href="#zakres">Zobacz, co robimy</a>
         </div>
         <ul class="trust" role="list">
@@ -183,7 +184,7 @@
           <h2 id="teaser-title">Sklep AMOR meble na Shopify, także w&nbsp;wersji czeskiej</h2>
           <p>Sklep z&nbsp;meblami do salonu, jadalni i&nbsp;sypialni: karty produktów z&nbsp;wymiarami i&nbsp;rysunkami technicznymi, konfigurator łóżka, poradnik zakupowy pod SEO oraz pomiar w&nbsp;GA4 i&nbsp;Google Ads. Czeska wersja działa na osobnej domenie, z&nbsp;cenami w&nbsp;koronach, a&nbsp;produkty i&nbsp;zamówienia prowadzi się w&nbsp;tym samym panelu.</p>
           <div class="teaser-actions">
-            <a class="btn btn-dark" href="realizacje">Zobacz całą realizację</a>
+            <a class="btn btn-primary" href="realizacje">Zobacz całą realizację</a>
             <a class="btn" href="https://amormeble.pl/" target="_blank" rel="noopener">Otwórz amormeble.pl <svg class="ic" aria-hidden="true"><use href="#i-arrow-up"/></svg><span class="visually-hidden"> (otwiera się w&nbsp;nowej karcie)</span></a>
           </div>
         </div>
@@ -258,7 +259,7 @@
         <div class="banner-row">
           <p>Odpiszemy w&nbsp;ciągu 24&nbsp;godzin, zwykle tego samego dnia. Analiza i&nbsp;wycena są bezpłatne.</p>
           <div class="banner-actions">
-            <a class="btn btn-dark btn-lg" href="./?pakiet=Sklep%20na%20Shopify#kontakt">Poproś o&nbsp;bezpłatną wycenę</a>
+            <a class="btn btn-primary btn-lg" href="./?pakiet=Sklep%20na%20Shopify#kontakt">Poproś o&nbsp;bezpłatną wycenę</a>
             <a class="btn btn-lg" href="tel:+48730329052"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>730&nbsp;329&nbsp;052</a>
           </div>
         </div>
@@ -275,11 +276,11 @@
         <a class="footer-logo brand" href="./" aria-label="Shoprise, strona główna"><img src="assets/futro/logo-s-192.webp" alt="" width="64" height="64" loading="lazy"><span>Shoprise</span></a>
         <p>Sklepy internetowe na Shopify i&nbsp;Shoperze, strony internetowe dla firm oraz kampanie Google Ads i&nbsp;Meta Ads. Z&nbsp;okolic Wieruszowa, dla firm z&nbsp;całej Polski.</p>
       </div>
-      <a class="btn btn-dark btn-lg" href="./#kontakt">Poproś o&nbsp;bezpłatną wycenę <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-primary" href="./#kontakt">Poproś o&nbsp;bezpłatną wycenę <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
     <div class="footer-grid">
       <nav class="footer-card" aria-labelledby="footer-oferta">
-        <h2 class="footer-title" id="footer-oferta" style="--tag:var(--sky)">Oferta</h2>
+        <h2 class="footer-title" id="footer-oferta">Oferta</h2>
         <ul role="list">
           <li><a href="sklepy-internetowe">Sklepy internetowe</a></li>
           <li><a href="strony-internetowe">Strony internetowe</a></li>
@@ -290,7 +291,7 @@
         </ul>
       </nav>
       <nav class="footer-card" aria-labelledby="footer-info">
-        <h2 class="footer-title" id="footer-info" style="--tag:var(--mint)">Informacje</h2>
+        <h2 class="footer-title" id="footer-info">Informacje</h2>
         <ul role="list">
           <li><a href="realizacje">Realizacje</a></li>
           <li><a href="blog/">Blog</a></li>
@@ -301,7 +302,7 @@
         </ul>
       </nav>
       <div class="footer-card">
-        <h2 class="footer-title" id="footer-kontakt" style="--tag:var(--lilac)">Kontakt</h2>
+        <h2 class="footer-title" id="footer-kontakt">Kontakt</h2>
         <ul role="list" aria-labelledby="footer-kontakt">
           <li><a href="mailto:biuro@shoprise.pl">biuro@shoprise.pl</a></li>
           <li><a href="tel:+48730329052">+48&nbsp;730&nbsp;329&nbsp;052</a></li>
@@ -321,7 +322,7 @@
   <a class="btn btn-primary" href="./#kontakt">Bezpłatna wycena</a>
 </nav>
 
-<script src="script.js?v=20261214-1" defer></script>
+<script src="script.js?v=20261214-2" defer></script>
 <script src="chat.js?v=20261214-4" defer></script>
 </body>
 </html>
