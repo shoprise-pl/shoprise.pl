@@ -490,3 +490,15 @@ h3 { font-size: clamp(1.2rem, 1.1rem + 0.45vw, 1.45rem); font-weight: 600; font-
 .banners-4 .ban-q { align-content: start; padding-top: 15.5rem; }
 .ban-q img { height: 13.5rem; top: 1rem; }
 .ban-q::after { background: linear-gradient(0deg, #000 46%, transparent 64%); }
+
+/* ===== Krótka strona + zapętlony film z taśmą (14.12, 21:45) ===== */
+.hero { padding-bottom: clamp(1rem, 3vw, 3rem); }
+.hero-belt { max-width: none; margin: clamp(1.5rem, 3vw, 3rem) calc(50% - 50vw) 0; transform: none; }
+.hero-belt::after { display: none; }
+.belt-loop { display: block; width: 100%; height: auto; -webkit-mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); }
+@media (max-width: 40rem) { .belt-loop { width: 190%; max-width: none; margin-left: -72%; } .hero-belt { overflow: hidden; } }
+.bento .b-cfg { grid-column: span 4; }
+.bento .b-receipt { grid-column: span 8; }
+@media (max-width: 62rem) { .bento .b-cfg, .bento .b-receipt { grid-column: span 12; } }
+#proces { padding-block: clamp(2rem, 4vw, 4rem); }
+.bento .b-phone { grid-row: auto; max-height: 34rem; }

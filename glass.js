@@ -94,6 +94,10 @@
     window.scrollTo({ top: top + (i / (items.length - 1)) * (kasa.offsetHeight - window.innerHeight) });
   });
 
+  /* Film z taśmą: przy ograniczonym ruchu stoi na pierwszej klatce */
+  const loop = document.querySelector('.belt-loop');
+  if (loop && reduce) { loop.removeAttribute('autoplay'); loop.pause(); }
+
   /* Odblask na szkle idzie za kursorem (tylko mysz) */
   if (fine) {
     document.addEventListener('pointermove', (e) => {
