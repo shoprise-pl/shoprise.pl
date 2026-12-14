@@ -1,0 +1,31 @@
+# Shoprise
+
+> Shoprise buduje sklepy internetowe na Shopify i strony internetowe dla firm oraz prowadzi kampanie Google Ads i Meta Ads. Biuro: Brzoza 64, 98-350 Biała, woj. łódzkie. Kontakt: biuro@shoprise.pl, tel. +48 730 329 052.
+
+## Oferta
+
+- [Sklepy internetowe na Shopify i Shoperze](https://shoprise.pl/sklepy-internetowe): Projektujemy i wdrażamy sklepy na Shopify i Shoperze, z płatnościami, dostawami i kampaniami Google Ads i Meta Ads. Bezpłatna, indywidualna wycena.
+- [Strony internetowe dla firm: Wieruszów, Wieluń, Kępno](https://shoprise.pl/strony-internetowe): Strony internetowe dla firm z Wieruszowa, Wielunia, Kępna i całej Polski: wizytówki, strony firmowe i serwisy, które zbierają zapytania. Bezpłatna wycena.
+- [Agencja Shopify: wdrożenie sklepu na Shopify](https://shoprise.pl/agencja-shopify): Agencja Shopify: budujemy sklepy na Shopify z płatnościami BLIK, dostawami, konfiguratorem i sprzedażą za granicę. Prosty sklep startuje po ok. 2 tygodniach. Bezpłatna wycena.
+- [Kampanie Google Ads dla sklepów internetowych i firm](https://shoprise.pl/google-ads): Kampanie Google Ads: produktowe i w wyszukiwarce, z pomiarem konwersji i raportem co miesiąc. Część wynagrodzenia zależy od wyników. Bezpłatna wycena.
+- [Kampanie Meta Ads: reklamy na Facebooku i Instagramie](https://shoprise.pl/meta-ads): Kampanie Meta Ads: reklamy na Facebooku i Instagramie z konfiguracją piksela, pomiarem konwersji i raportem co miesiąc. Bezpłatna wycena.
+- [Ile kosztuje sklep internetowy? Wdrożenie i koszty stałe](https://shoprise.pl/ile-kosztuje-sklep-internetowy): Ile kosztuje sklep internetowy: abonament Shopify od 79 zł miesięcznie, prowizje od płatności, domena i wdrożenie wyceniane indywidualnie. Przykład dla 30 000 zł obrotu.
+- [Realizacje: sklep AMOR meble na Shopify z konfiguratorem](https://shoprise.pl/realizacje): Sklep z meblami AMOR meble na Shopify: konfigurator łóżka, kolekcje i rabat za zestaw, karty z rysunkami technicznymi, poradnik zakupowy i wyniki PageSpeed.
+- [Strony internetowe Wieruszów: strony i sklepy dla firm](https://shoprise.pl/strony-internetowe-wieruszow): Strony firmowe i sklepy internetowe dla firm z Wieruszowa i okolic: wizytówka Google, formularz, płatności i dostawy. Bezpłatna wycena.
+- [Strony internetowe Wieluń: strony i sklepy dla firm](https://shoprise.pl/strony-internetowe-wielun): Strony firmowe i sklepy internetowe dla firm z Wielunia i okolic: wizytówka Google, formularz, płatności i dostawy. Bezpłatna wycena.
+- [Strony internetowe Kępno: strony i sklepy dla firm](https://shoprise.pl/strony-internetowe-kepno): Strony firmowe i sklepy internetowe dla firm z Kępna i okolic: wizytówka Google, formularz, płatności i dostawy. Bezpłatna wycena.
+
+## Blog
+
+- [Allegro czy własny sklep internetowy: koszty](https://shoprise.pl/blog/allegro-czy-wlasny-sklep): Allegro czy własny sklep? Prowizje Allegro i opłaty Shopify na liczbach, zasady dotyczące danych klientów i sposób na połączenie obu kanałów.
+- [Google Ads dla sklepu z meblami: co przygotować](https://shoprise.pl/blog/google-ads-dla-sklepu-z-meblami): Lista kontrolna przed kampanią Google Ads w sklepie z meblami: dane produktów i wymiary, Merchant Center, dostawa i zwroty, szybkość strony, pomiar i zgody.
+- [Ile kosztuje sklep na Shopify? Cennik Shopify w złotych](https://shoprise.pl/blog/ile-kosztuje-sklep-na-shopify): Ile kosztuje sklep na Shopify w Polsce: abonament w złotych, prowizje za BLIK i karty, motyw, aplikacje i domena. Przykład policzony na cenniku.
+- [Konfigurator produktu w sklepie internetowym](https://shoprise.pl/blog/konfigurator-produktu-w-sklepie-internetowym): Konfigurator produktu w sklepie: kiedy ma sens, cztery sposoby budowy w Shopify, limit 3 opcji i 2048 wariantów oraz przykład z cenami ze sklepu.
+- [Microsoft Clarity w sklepie internetowym: co daje](https://shoprise.pl/blog/microsoft-clarity-w-sklepie-internetowym): Microsoft Clarity w sklepie na Shopify: nagrania sesji, mapy cieplne, rage clicks, instalacja, zgoda na pliki cookie, raporty o ruchu z AI i ograniczenia.
+- [Pozycjonowanie w Bing AI i Copilocie: poradnik](https://shoprise.pl/blog/pozycjonowanie-w-bing-ai-copilot): Jak trafić do odpowiedzi Copilota i Bing: Bing Webmaster Tools, mapa strony, IndexNow, Bing Places i raport AI Performance. Krok po kroku, ze źródłami.
+- [Pozycjonowanie w ChatGPT i AI Overviews: poradnik](https://shoprise.pl/blog/pozycjonowanie-w-chatgpt): Jak sprawić, żeby ChatGPT, Gemini, Copilot i AI Overviews polecały Twój sklep: indeksacja w Google i Bing, boty AI w robots.txt, treści i dane produktowe.
+- [SEO, AEO i GEO: czym się różnią i co z nich ma sklep](https://shoprise.pl/blog/seo-aeo-geo): SEO, AEO i GEO po ludzku: czym się różnią, skąd AI bierze odpowiedzi i co mały sklep internetowy powinien zrobić w 2026 roku, a czego nie musi.
+- [Shopify czy Shoper: którą platformę wybrać](https://shoprise.pl/blog/shopify-czy-shoper): Shopify czy Shoper? Porównanie cen, sprzedaży za granicą, aplikacji i polskich integracji. Polecamy Shopify, a Shoper tylko dla sklepu na Polskę.
+- [Sklep na rynek czeski: Seznam, Heureka, Zboží.cz](https://shoprise.pl/blog/sklep-na-rynek-czeski): Czym rynek czeski różni się od polskiego: Seznam i Sklik, Heureka, Zboží.cz, automaty paczkowe. Jak uruchomić czeską wersję sklepu na Shopify.
+- [Sprzedaż za granicę: gdzie działają Zakupy Google](https://shoprise.pl/blog/sprzedaz-za-granice-zakupy-google): W 9 z 27 krajów Unii nie ma Zakupów Google, m.in. na Litwie, Łotwie i w Chorwacji. Mapa krajów oraz płatności i dostawa na wybranych rynkach.
+- [Zakupy przez agentów AI: co to znaczy dla sklepów](https://shoprise.pl/blog/zakupy-przez-agentow-ai): Zakupy w ChatGPT, Gemini i Copilot, agenci w sklepach Shopify: co już działa, co dotrze do Polski i jak przygotować sklep internetowy na klientów-agentów.

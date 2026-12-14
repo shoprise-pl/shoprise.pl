@@ -74,3 +74,8 @@ img { border-color: transparent !important; }
 @media (prefers-reduced-transparency: reduce) { .site-header, .quick-bar { background: #1A1A1A !important; } }
 /* naklejki bez pigułek: zwykły, cichy tekst */
 .sticker { background: none !important; box-shadow: none !important; padding: 0 !important; border-radius: 0; color: var(--ink-soft) !important; font-weight: 520; letter-spacing: 0; text-transform: none; }
+/* przedmiot w nagłówku wpisu */
+.post-head .wrap { position: relative; }
+.head-obj { position: absolute; right: 0; top: 50%; width: min(24rem, 34%); height: auto; transform: translateY(-50%); mix-blend-mode: lighten; pointer-events: none; }
+.post-head .page-head-copy { position: relative; z-index: 1; max-width: 62%; }
+@media (max-width: 61.99rem) { .head-obj { position: static; transform: none; width: min(15rem, 60%); margin: 0 0 0.5rem -1rem; display: block; } .post-head .page-head-copy { max-width: none; } }
