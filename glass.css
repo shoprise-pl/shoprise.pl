@@ -6,8 +6,8 @@
 @font-face { font-family: 'Archivo Fallback'; src: local('Arial'); size-adjust: 103%; ascent-override: 88%; descent-override: 21%; line-gap-override: 0%; }
 
 :root {
-  --ink: #0A0C11;          /* scena: prawie czarny, lekko granatowy */
-  --ink-2: #11141B;
+  --ink: #1A1A1A;          /* scena: prawie czarny, lekko granatowy */
+  --ink-2: #212121;
   --paper: #EEE4D8;        /* arkusz: chłodna biel */
   --text: #F4F6FA;
   --text-2: rgba(244, 246, 250, 0.66);
@@ -451,3 +451,42 @@ h3 { font-size: clamp(1.2rem, 1.1rem + 0.45vw, 1.45rem); font-weight: 600; font-
 .ban-l::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #000 26%, rgba(0, 0, 0, 0.55) 44%, transparent 60%); }
 @media (max-width: 40rem) { .ban-l img { height: 60%; top: 0; right: auto; } .ban-l::after { background: linear-gradient(0deg, #000 30%, transparent 58%); } }
 .ban-s::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, #000 24%, transparent 50%); }
+
+/* ===== Szary motyw: jedna grafitowa scena, panele o ton jaśniejsze, szkło z cienką krawędzią (14.12, 21:30) ===== */
+:root { --panel: #212121; --panel-2: #272727; --line: rgba(255, 255, 255, 0.08); }
+.aurora { opacity: 0.55; }
+.sheet { --dark: #F4F4F4; --dark-2: rgba(244, 244, 244, 0.62); background: var(--panel); color: var(--text); color-scheme: dark; box-shadow: inset 0 0 0 1px var(--line); }
+.sheet .glass, .glass { background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.025)); -webkit-backdrop-filter: blur(24px) saturate(1.4); backdrop-filter: blur(24px) saturate(1.4); box-shadow: inset 0 0 0 1px var(--line), inset 0 1px 0 rgba(255, 255, 255, 0.07); }
+.sheet .glass::before, .sheet .glass::after { display: block; }
+.sheet .glass::before { background: radial-gradient(22rem circle at var(--mx, 50%) var(--my, 0%), rgba(214, 173, 242, 0.14), transparent 62%); }
+.sheet .btn { color: var(--text); background: rgba(255, 255, 255, 0.07); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12); }
+.sheet .btn-primary { color: #141414; background: #fff; box-shadow: 0 18px 44px -18px rgba(143, 116, 255, 0.6); }
+.sheet .pills li { background: rgba(255, 255, 255, 0.05); box-shadow: inset 0 0 0 1px var(--line); color: var(--text); }
+.sheet .tag { background: rgba(214, 173, 242, 0.14); color: #E3C8F7; box-shadow: inset 0 0 0 1px rgba(214, 173, 242, 0.25); }
+.sheet :focus-visible { outline-color: var(--lilac); }
+.sheet a:not(.btn) { color: inherit; }
+.b-shot .window-bar i { background: rgba(255, 255, 255, 0.18); } .b-shot .window-url { background: rgba(255, 255, 255, 0.06); color: var(--text-2); }
+.b-shot img { box-shadow: none; }
+.ban, .b-receipt { box-shadow: inset 0 0 0 1px var(--line); }
+/* telefon: wypełnia kartę, tekst nad nim, bez pustego pola */
+.b-phone { background: #000 !important; box-shadow: inset 0 0 0 1px var(--line) !important; grid-template-rows: auto 1fr; align-content: stretch; overflow: hidden; position: relative; }
+.b-phone::before { content: ""; position: absolute; inset: 0; background: radial-gradient(70% 45% at 50% 62%, rgba(124, 84, 240, 0.38), transparent 70%); pointer-events: none; }
+.b-phone > * { position: relative; }
+.phone { width: min(21rem, 88%); align-self: start; margin-top: 0.6rem; border-radius: 40px 40px 0 0; }
+.phone img { border-radius: 32px 32px 0 0; width: 100%; height: auto; }
+@media (min-width: 62.01rem) { .b-phone { max-height: 52rem; } }
+/* banery pomocnicze */
+.shot-ban { background: #000; box-shadow: inset 0 0 0 1px var(--line); position: relative; }
+.shot-ban::before { content: ""; position: absolute; inset: 0; background: radial-gradient(60% 55% at 50% 45%, rgba(124, 84, 240, 0.3), transparent 70%); }
+.shot-ban img { position: relative; mix-blend-mode: lighten; -webkit-mask-image: none; mask-image: none; aspect-ratio: 3 / 2; object-fit: cover; }
+.banners-4 .ban-q { grid-column: span 3; min-height: 27rem; }
+.banners-4 { grid-template-columns: repeat(12, 1fr); }
+.ban-q img { height: 52%; top: 2%; }
+.ban-q::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, #000 40%, transparent 62%); }
+.ban-q .ban-copy h3 { font-size: 1.35rem; } .ban-q .ban-copy p { font-size: 0.9375rem; }
+@media (max-width: 62rem) { .banners-4 .ban-q { grid-column: span 6; } }
+@media (max-width: 40rem) { .banners-4 .ban-q { grid-column: span 12; min-height: 24rem; } }
+@media (prefers-reduced-transparency: reduce) { .sheet .glass, .glass { background: var(--panel-2); } }
+.banners-4 .ban-q { align-content: start; padding-top: 15.5rem; }
+.ban-q img { height: 13.5rem; top: 1rem; }
+.ban-q::after { background: linear-gradient(0deg, #000 46%, transparent 64%); }
