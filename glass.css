@@ -374,3 +374,86 @@ h3 { font-size: clamp(1.2rem, 1.1rem + 0.45vw, 1.45rem); font-weight: 600; font-
 }
 
 @media (min-width: 64rem) and (max-width: 76rem) { .nav-list a:not(.btn) { padding: 0.5rem 0.5rem; font-size: 0.875rem; } .brand img { width: 8.2rem; } }
+
+/* ===== Futro, taśma i paragon (14.12) ===== */
+:root { --fur: #5B2BB5; --cream: #EFE8DA; --mono: ui-monospace, 'SF Mono', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, monospace; }
+.brand { align-items: center; gap: 0.6rem; text-decoration: none; color: var(--text); }
+.brand img { width: 2.5rem; height: 2.5rem; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.45)); transition: transform 320ms var(--ease-out); }
+.brand span { font-size: 1.3rem; font-weight: 700; font-stretch: 112%; letter-spacing: -0.035em; line-height: 1; }
+@media (hover: hover) and (pointer: fine) { .brand:hover img { transform: rotate(-8deg) scale(1.06); } }
+.footer-logo.brand img { width: 4rem; height: 4rem; } .footer-logo.brand span { font-size: 2rem; }
+@media (min-width: 64rem) and (max-width: 76rem) { .brand img { width: 2.2rem; height: 2.2rem; } .brand span { font-size: 1.15rem; } }
+
+/* Hero: zdjęcie taśmy zamiast okna */
+.hero-belt { position: relative; margin: clamp(0.5rem, 2vw, 1.5rem) auto 0; max-width: 84rem; transform: translate3d(0, calc(var(--py, 0) * 1px), 0); will-change: transform; }
+.hero-belt img { display: block; width: 100%; height: auto; mix-blend-mode: lighten; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent), linear-gradient(180deg, transparent, #000 14%, #000 78%, transparent); -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent), linear-gradient(180deg, transparent, #000 14%, #000 78%, transparent); mask-composite: intersect; }
+.hero-belt::after { content: ""; position: absolute; left: 68%; top: 28%; width: 26%; height: 46%; background: radial-gradient(closest-side, rgba(170, 120, 255, 0.5), transparent); mix-blend-mode: screen; pointer-events: none; animation: scan 3.4s var(--ease-in-out) infinite alternate; }
+@keyframes scan { from { opacity: 0.25; } to { opacity: 0.9; } }
+
+/* Taśma z usługami: sekcja przypięta, przedmioty przejeżdżają pod laserem */
+.kasa { position: relative; background: var(--ink); }
+.kasa-head { text-align: center; display: grid; gap: 0.8rem; justify-items: center; }
+.kasa-head p { max-width: 36rem; color: var(--text-2); font-size: 1.125rem; }
+.belt { position: relative; }
+.belt-track { list-style: none; margin: 0; padding: 0; display: flex; }
+.item { flex: none; display: grid; justify-items: center; text-align: center; }
+.item img { display: block; width: min(21rem, 62vw); height: auto; }
+.belt-track { position: relative; z-index: 1; mix-blend-mode: lighten; }
+.item-copy { display: grid; gap: 0.5rem; justify-items: center; max-width: 22rem; }
+.item-copy h3 { font-size: clamp(1.4rem, 1.1rem + 1vw, 1.9rem); }
+.item-copy p { color: var(--text-2); }
+.item-copy .more { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.75rem; font-weight: 580; color: var(--lilac); text-decoration: none; }
+.belt-rubber, .laser { display: none; }
+
+@media (min-width: 56rem) and (prefers-reduced-motion: no-preference) {
+  .kasa { height: 420vh; }
+  .kasa-pin { position: sticky; top: 0; height: 100vh; min-height: 40rem; overflow: clip; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; padding-top: clamp(6rem, 12vh, 8.5rem); }
+  .belt { align-self: center; min-width: 0; }
+  .belt .belt-track { --w: 27rem; padding-inline: calc(50vw - var(--w) / 2); will-change: transform; transform: translate3d(calc(var(--x, 0) * 1px), 0, 0); }
+  .item { width: var(--w); grid-template-rows: 19rem auto; }
+  .item img { width: 19rem; align-self: end; position: relative; z-index: 2; transform: scale(0.78); transform-origin: 50% 88%; opacity: 0.55; transition: transform 520ms var(--ease-out), opacity 320ms var(--ease-out); }
+  .item-copy { margin-top: 5.2rem; opacity: 0.18; transform: translateY(10px); transition: opacity 320ms var(--ease-out), transform 520ms var(--ease-out); }
+  .item.on img { transform: scale(1); opacity: 1; }
+  .item.on .item-copy { opacity: 1; transform: none; }
+  /* guma: prążki przesuwają się razem z przedmiotami */
+  .belt-rubber { display: block; position: absolute; left: 0; right: 0; top: 15.4rem; height: 6.2rem; z-index: 0;
+    background: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.035) 0 2px, transparent 2px 46px) calc(var(--x, 0) * 1px) 0, linear-gradient(180deg, #23212a, #121117 55%, #0c0b10);
+    box-shadow: inset 0 3px 0 var(--cream), inset 0 4px 14px rgba(0, 0, 0, 0.6), inset 0 -3px 0 #cfc7b6, 0 40px 60px -30px rgba(0, 0, 0, 0.9);
+    transform: perspective(900px) rotateX(38deg); transform-origin: 50% 0; }
+  /* laser skanera: stoi w miejscu, na środku */
+  .laser { display: block; position: absolute; left: 50%; top: 1rem; width: 2px; height: 21rem; z-index: 3; margin-left: -1px; background: linear-gradient(180deg, transparent, #c9a6ff 18%, #fff 50%, #c9a6ff 82%, transparent); box-shadow: 0 0 18px 4px rgba(170, 120, 255, 0.75), 0 0 90px 30px rgba(140, 90, 255, 0.28); animation: scan 1.6s var(--ease-in-out) infinite alternate; pointer-events: none; }
+}
+@media (max-width: 55.99rem), (prefers-reduced-motion: reduce) {
+  .kasa { padding: clamp(3rem, 2rem + 6vw, 6rem) 0; }
+  .belt-track { flex-direction: column; gap: 2.5rem; align-items: center; margin-top: 2rem; padding-inline: 1.25rem; }
+  .item img { margin-bottom: -0.5rem; }
+}
+
+/* Arkusz: pełne, spokojne karty zamiast szkła z obwódką */
+.sheet .glass { background: #fff; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: 0 1px 0 rgba(13, 16, 22, 0.04), 0 30px 60px -40px rgba(30, 20, 70, 0.35); }
+.sheet .glass::before, .sheet .glass::after { display: none; }
+
+/* Paragon z wynikami */
+.b-receipt { grid-column: span 8; position: relative; display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr); align-items: start; gap: 0; padding: 0; border-radius: var(--r); background: #000; color: var(--dark); overflow: hidden; min-height: 27rem; }
+.b-receipt .printer { width: 100%; height: auto; align-self: center; transform: scale(1.12); }
+.slot { position: relative; align-self: stretch; padding: 1.6rem 1.6rem 0 0; overflow: hidden; }
+.slot::before { content: ""; position: absolute; left: -0.4rem; right: 1.2rem; top: 1.25rem; height: 0.7rem; border-radius: 99px; background: #17151c; box-shadow: inset 0 3px 6px #000, 0 1px 0 rgba(255, 255, 255, 0.14); z-index: 2; }
+.paper { position: relative; margin-top: 0.3rem; padding: 2.2rem 1.5rem 2.6rem; background: linear-gradient(180deg, #e3ddd0, #fbf8f1 3.5rem, #fbf8f1); font-family: var(--mono); font-size: 0.875rem; line-height: 1.5;
+  --z: 0.7rem; -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% 100% / var(--z) 51% repeat-x, linear-gradient(#000 0 0) top / 100% calc(100% - var(--z) / 2 + 1px) no-repeat; mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% 100% / var(--z) 51% repeat-x, linear-gradient(#000 0 0) top / 100% calc(100% - var(--z) / 2 + 1px) no-repeat;
+  transform: translateY(-104%); transition: transform 1700ms cubic-bezier(0.22, 1, 0.36, 1) 150ms; }
+.b-receipt.in .paper { transform: none; }
+.paper h3 { font-family: var(--font); font-size: 1.5rem; letter-spacing: -0.03em; color: var(--dark); }
+.paper .r-sub { font-size: 0.75rem; color: var(--dark-2); margin-top: 0.2rem; }
+.paper dl { margin: 1.1rem 0 0; display: grid; }
+.paper dl div { display: flex; align-items: baseline; gap: 0.5rem; padding: 0.42rem 0; }
+.paper dt { flex: 1; display: flex; align-items: baseline; gap: 0.5rem; color: var(--dark-2); }
+.paper dt::after { content: ""; flex: 1; border-bottom: 2px dotted rgba(13, 16, 22, 0.22); transform: translateY(-0.25em); }
+.paper dd { margin: 0; font-weight: 600; color: var(--dark); font-variant-numeric: tabular-nums; }
+.paper .r-total { margin-top: 0.7rem; padding-top: 0.9rem; border-top: 2px dashed rgba(13, 16, 22, 0.3); }
+.paper .r-total dt { color: var(--dark); font-weight: 600; } .paper .r-total dd { font-size: 1.5rem; color: var(--fur); }
+.b .paper .r-note, .paper .r-note { margin-top: 1rem; font-family: var(--font); font-size: 0.8125rem; color: var(--dark-2); }
+@media (max-width: 62rem) { .b-receipt { grid-column: span 12; } }
+@media (max-width: 40rem) { .b-receipt { grid-template-columns: 1fr; } .b-receipt .printer { width: 62%; margin: 0 auto -2.5rem; transform: none; } .slot { padding: 1.2rem 1rem 0; } .slot::before { left: 0.4rem; right: 0.4rem; top: 0.85rem; } }
+
+.cta-logo { width: 7rem; height: 7rem; filter: drop-shadow(0 22px 26px rgba(0, 0, 0, 0.55)); animation: bob 5.5s var(--ease-in-out) infinite alternate; }
+@media (prefers-reduced-motion: reduce) { .hero-belt, .paper { transform: none; transition: none; } .hero-belt::after, .cta-logo { animation: none; } }

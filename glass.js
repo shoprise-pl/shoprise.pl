@@ -7,6 +7,12 @@
   const win = document.querySelector('.window');
   const stage = document.querySelector('.stage');
   const drift = [...document.querySelectorAll('[data-drift]')];
+  const kasa = document.querySelector('.kasa');
+  const track = kasa && kasa.querySelector('.belt-track');
+  const rubber = kasa && kasa.querySelector('.belt-rubber');
+  const items = track ? [...track.children] : [];
+  const pinned = window.matchMedia('(min-width: 56rem) and (prefers-reduced-motion: no-preference)');
+  let onIdx = -1;
 
   /* Jeden odczyt przewinięcia na klatkę: nagłówek, okno w hero i lekka paralaksa */
   let ticking = false;
@@ -16,6 +22,17 @@
     if (header) header.dataset.scrolled = String(y > 24);
     if (reduce) return;
     const vh = window.innerHeight;
+    /* Taśma: przewinięcie sekcji zamienia się w przesuw przedmiotów; ten na środku jest „zeskanowany” */
+    if (track && pinned.matches) {
+      const r = kasa.getBoundingClientRect();
+      const p = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - vh)));
+      const step = items[0].offsetWidth;
+      const x = -p * step * (items.length - 1);
+      track.style.setProperty('--x', x.toFixed(1));
+      if (rubber) rubber.style.setProperty('--x', x.toFixed(1));
+      const idx = Math.round(p * (items.length - 1));
+      if (idx !== onIdx) { items.forEach((el, i) => el.classList.toggle('on', i === idx)); onIdx = idx; }
+    }
     if (win && stage) {
       const r = stage.getBoundingClientRect();
       const p = Math.min(1, Math.max(0, (vh - r.top) / (vh * 0.85)));
@@ -67,6 +84,15 @@
   } else {
     targets.forEach((el) => el.classList.add('in'));
   }
+
+  /* Klawiatura: fokus na linku przedmiotu poza ekranem przewija taśmę do niego */
+  if (track) track.addEventListener('focusin', (e) => {
+    if (!pinned.matches) return;
+    const i = items.indexOf(e.target.closest('.item'));
+    if (i < 0 || i === onIdx) return;
+    const top = kasa.getBoundingClientRect().top + window.scrollY;
+    window.scrollTo({ top: top + (i / (items.length - 1)) * (kasa.offsetHeight - window.innerHeight) });
+  });
 
   /* Odblask na szkle idzie za kursorem (tylko mysz) */
   if (fine) {
