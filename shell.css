@@ -97,3 +97,16 @@ body { color: var(--text); text-rendering: optimizeLegibility; }
 .table-wrap { width: 100%; max-width: calc(100vw - 2 * var(--gutter)) !important; }
 main .btn { max-width: 100%; white-space: normal !important; text-align: center; line-height: 1.2 !important; padding-block: 0.7rem !important; }
 .callout, .callout > * { min-width: 0; max-width: 100%; }
+
+.calc { margin: 1.25rem 0 2rem; padding: clamp(1rem, 0.6rem + 1.6vw, 1.5rem); border-radius: 1.25rem; background: #222222; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08); }
+.calc-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0.9rem 1rem; }
+.calc label { display: grid; gap: 0.35rem; font-size: 0.875rem; font-weight: 560; color: var(--text-2); }
+.calc input, .calc select { width: 100%; min-height: 2.75rem; padding: 0 0.8rem; border: 0; border-radius: 0.75rem; background: #1A1A1A; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14); color: var(--text); font: 560 1rem/1 'Archivo', 'Archivo Fallback', Arial, sans-serif; }
+.calc input:focus-visible, .calc select:focus-visible { outline: 2px solid #CBBDFF; outline-offset: 2px; }
+.calc-out { margin: 1.25rem 0 0; display: grid; gap: 0; }
+.calc-out > div { display: flex; justify-content: space-between; gap: 1rem; padding: 0.6rem 0; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+.calc-out dt { color: var(--text-2); font-weight: 400; }
+.calc-out dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+.calc-total dt, .calc-total dd { color: var(--text); font-weight: 640; font-size: 1.125rem; }
+.calc-total small { display: block; font-size: 0.8125rem; font-weight: 400; color: var(--text-2); }
+.calc-note { margin: 0.75rem 0 0 !important; font-size: 0.875rem; color: var(--text-2); }
