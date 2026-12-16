@@ -106,6 +106,30 @@ var SR_EN = (document.documentElement.lang || '').toLowerCase().indexOf('en') ==
   };
   loadClarity(getConsent() === 'yes');
 
+  /* ---------- Meta Pixel (reklamy na Facebooku i Instagramie) ----------
+     Wczytuje się dopiero po „Akceptuję”; bez zgody nic do Meta nie wysyłamy. Po „Odrzucam” wycofuje zgodę.
+     Zdarzenia: PageView (każda strona), Lead (wysłany formularz albo czat), Contact (klik w telefon lub e-mail).
+     Zbiór danych: portfolio Meta „Shoprise”. Puste ID = piksel wyłączony. */
+  const META_PIXEL_ID = '';
+  const loadPixel = () => {
+    if (!META_PIXEL_ID) return;
+    if (window.fbq) { window.fbq('consent', 'grant'); return; }
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = [];
+      t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+    }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+    window.fbq('init', META_PIXEL_ID);
+    window.fbq('track', 'PageView');
+  };
+  const stopPixel = () => { if (window.fbq) window.fbq('consent', 'revoke'); };
+  window.srTrack = (event, params) => { if (window.fbq && getConsent() === 'yes') window.fbq('track', event, params || {}); };
+  if (getConsent() === 'yes') loadPixel();
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest('a[href^="tel:"], a[href^="mailto:"]');
+    if (link) window.srTrack('Contact', { content_name: link.href.startsWith('tel:') ? 'telefon' : 'email' });
+  });
+
   let consentBox = null;
   const openConsent = () => {
     if (consentBox) return;
@@ -114,7 +138,7 @@ var SR_EN = (document.documentElement.lang || '').toLowerCase().indexOf('en') ==
     consentBox.setAttribute('aria-labelledby', 'consent-title');
     consentBox.innerHTML =
       '<h2 class="consent-title" id="consent-title" tabindex="-1">' + (SR_EN ? 'Cookies' : 'Pliki cookies') + '</h2>' +
-      (SR_EN ? '<p>We use cookies for visit statistics. Details in the <a href="/polityka-prywatnosci">privacy policy</a> (in Polish).</p>' : '<p>Używamy plików cookies do statystyk odwiedzin. Szczegóły w&nbsp;<a href="/polityka-prywatnosci">polityce prywatności</a>.</p>') +
+      (SR_EN ? '<p>We use cookies for visit statistics and to measure our ads on Facebook and Instagram (Meta). Details in the <a href="/polityka-prywatnosci">privacy policy</a> (in Polish).</p>' : '<p>Używamy plików cookies do statystyk odwiedzin i&nbsp;mierzenia naszych reklam na Facebooku i&nbsp;Instagramie (Meta). Szczegóły w&nbsp;<a href="/polityka-prywatnosci">polityce prywatności</a>.</p>') +
       '<div class="consent-actions">' +
       '<button type="button" class="btn btn-primary" data-consent="yes">' + (SR_EN ? 'Accept' : 'Akceptuję') + '</button>' +
       '<button type="button" class="btn" data-consent="no">' + (SR_EN ? 'Decline' : 'Odrzucam') + '</button>' +
@@ -126,6 +150,7 @@ var SR_EN = (document.documentElement.lang || '').toLowerCase().indexOf('en') ==
       if (!choice) return;
       saveConsent(choice.dataset.consent);
       loadClarity(choice.dataset.consent === 'yes');
+      if (choice.dataset.consent === 'yes') loadPixel(); else stopPixel();
       if (consentBox.open && consentBox.close) consentBox.close();
       close();
     });
@@ -229,6 +254,7 @@ var SR_EN = (document.documentElement.lang || '').toLowerCase().indexOf('en') ==
       button.textContent = SR_EN ? 'Enquiry sent' : 'Zapytanie wysłane';
       setStatus('ok', SR_EN ? 'Thanks, your enquiry has arrived. We reply within 24 hours.' : 'Dzięki, zapytanie dotarło. Odpiszemy w ciągu 24 godzin.');
       if (window.clarity) window.clarity('event', 'zapytanie_wyslane');
+      window.srTrack('Lead', { content_name: 'formularz' });
     } catch (err) {
       button.disabled = false;
       button.textContent = buttonLabel;

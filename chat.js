@@ -55,6 +55,7 @@
       const r = await fetch(ENDPOINT, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
       if (!r.ok) throw new Error(String(r.status));
       form.reset(); say('ok', T.ok);
+      if (window.srTrack) window.srTrack('Lead', { content_name: 'czat' });
     } catch (err) {
       say('err', T.err);
     } finally { send.disabled = false; }
