@@ -239,7 +239,7 @@
               <li>Google podaje, że przekierowania 301 nie powodują utraty PageRank. Pozycje spadają wtedy, gdy stare adresy zaczynają zwracać błąd 404.</li>
               <li>Każdy stary adres kieruj na jego nowy odpowiednik. Przekierowanie wszystkiego na stronę główną Google może potraktować jak błąd (soft 404).</li>
               <li>Shopify importuje przekierowania z&nbsp;pliku CSV. Limit to 100&nbsp;000 przekierowań na sklep.</li>
-              <li>Przekierowanie w&nbsp;Shopify działa tylko z&nbsp;adresu, który zwraca 404. Części ścieżek i&nbsp;adresów z&nbsp;końcówką .html nie da się przekierować.</li>
+              <li>Przekierowanie w&nbsp;Shopify działa tylko z&nbsp;adresu, który zwraca 404. Kilka początków ścieżek jest zablokowanych, a&nbsp;adresy z&nbsp;parametrami mogą nie zadziałać.</li>
               <li>Przekierowania trzymaj co najmniej rok. Wahania pozycji w&nbsp;trakcie przenosin są według Google normalne.</li>
             </ul>
           </div>
@@ -247,7 +247,7 @@
           <p>Dlaczego polecamy Shopify, opisujemy w&nbsp;porównaniu <a href="/blog/shopify-czy-shoper">Shopify czy Shoper</a>. Tutaj zajmujemy się samą przeprowadzką. Opieramy się na dokumentacji Google i&nbsp;Shopify, bez obietnic co do pozycji.</p>
 
           <h2 id="skad-spadki">Skąd biorą się spadki po migracji</h2>
-          <p>Shopify ma własną, stałą strukturę adresów: produkty są pod /products/, a&nbsp;kolekcje pod /collections/. Adresy z&nbsp;Shopera prawie nigdy się z&nbsp;nią nie pokrywają. Dla Google to przeniesienie strony ze zmianą adresów, nawet jeśli domena zostaje ta sama.</p>
+          <p>Shopify ma własną, stałą strukturę adresów: produkty są pod /products/, a&nbsp;kolekcje pod /collections/. Shoper buduje adresy inaczej. Domyślny adres produktu ma tam według dokumentacji Shopera postać twojadomena.pl/pl/p/Nazwa-produktu/36, a&nbsp;sklep może mieć też własne „przyjazne” adresy, np. twojadomena.pl/nazwa-produktu, ustawione ręcznie albo aplikacją. Żaden z&nbsp;tych wzorów nie pokrywa się z&nbsp;adresami Shopify. Dla Google to przeniesienie strony ze zmianą adresów, nawet jeśli domena zostaje ta sama.</p>
           <p>Jeśli stary adres produktu po migracji zwraca 404, Google z&nbsp;czasem usuwa go z&nbsp;wyników, a&nbsp;linki z&nbsp;innych stron prowadzą donikąd. Przekierowanie 301 mówi wyszukiwarce, pod jakim adresem jest teraz ta sama treść.</p>
 
           <h2 id="przed">Przed migracją: spisz adresy i&nbsp;dane</h2>
@@ -265,7 +265,7 @@
           <p>Kieruj od razu na adres docelowy. Google zaleca unikać łańcuchów przekierowań: najlepiej poniżej trzech kroków.</p>
 
           <h2 id="przekierowania">Przekierowania w&nbsp;Shopify: co działa, a&nbsp;co nie</h2>
-          <p>Shopify ma wbudowane przekierowania i&nbsp;import z&nbsp;pliku CSV z&nbsp;polami „Redirect from” i&nbsp;„Redirect to”. Sklep może mieć do 100&nbsp;000 przekierowań, a&nbsp;w&nbsp;planie Plus do 200&nbsp;milionów. Z&nbsp;dokumentacji Shopify wynikają trzy ograniczenia, o&nbsp;których warto wiedzieć przed startem:</p>
+          <p>Shopify ma wbudowane przekierowania i&nbsp;import z&nbsp;pliku CSV z&nbsp;polami „Redirect from” i&nbsp;„Redirect to”. Sklep może mieć do 100&nbsp;000 przekierowań, a&nbsp;w&nbsp;planie Plus do 200&nbsp;milionów. Z&nbsp;dokumentacji Shopify wynikają cztery ograniczenia, o&nbsp;których warto wiedzieć przed startem:</p>
           <div class="table-wrap" role="region" aria-labelledby="tabela-roznice" tabindex="0">
             <table>
               <caption id="tabela-roznice">Ograniczenia przekierowań w&nbsp;Shopify według pomocy Shopify (stan na 16&nbsp;grudnia 2026)</caption>
@@ -275,11 +275,13 @@
               <tbody>
                 <tr><th scope="row">Tylko z&nbsp;adresów, które nie działają</th><td>Jeśli stary adres nadal otwiera jakąś stronę w&nbsp;nowym sklepie, przekierowanie nie zadziała</td></tr>
                 <tr><th scope="row">Zablokowane początki ścieżek</th><td>Nie przekierujesz adresów zaczynających się m.in. od /apps, /cart, /orders, /services i&nbsp;/shop</td></tr>
-                <tr><th scope="row">Adresy z&nbsp;końcówką .html</th><td>Dokumentacja wymienia je wśród adresów, których nie da się przekierować</td></tr>
+                <tr><th scope="row">Adres z&nbsp;końcówką .html</th><td>Nie przekierujesz go na ten sam adres bez .html, bo Shopify traktuje oba jako jeden adres. Ograniczenie dotyczy tylko takiej pary</td></tr>
+                <tr><th scope="row">Adresy z&nbsp;parametrami (ze znakiem ?)</th><td>Według dokumentacji mogą nie działać z&nbsp;przekierowaniami zgodnie z&nbsp;oczekiwaniem</td></tr>
               </tbody>
             </table>
           </div>
-          <p>Sprawdź więc format swoich adresów w&nbsp;Shoperze, zanim obiecasz sobie pełne pokrycie. Jeśli część z&nbsp;nich wpada w&nbsp;te ograniczenia, przekierowania trzeba ustawić poza Shopify, na poziomie domeny, albo pogodzić się z&nbsp;utratą tych adresów.</p>
+          <p>Domyślne adresy produktów w&nbsp;Shoperze zaczynają się od /pl/p/, czyli nie wpadają w&nbsp;zablokowane początki ścieżek. Co do zasady da się je więc przekierować. Jedno zastrzeżenie: Shopify stosuje przekierowania także do podkatalogów językowych i&nbsp;rynkowych. Jeśli nowy sklep ma podkatalog /pl, sprawdź kilka starych adresów na sklepie testowym, zanim przełączysz domenę.</p>
+          <p>Tego nie da się rozstrzygnąć z&nbsp;samej dokumentacji. Przed migracją robimy listę wzorów adresów starego sklepu i&nbsp;testujemy po jednym adresie z&nbsp;każdego wzoru.</p>
 
           <h2 id="dzien">Dzień przełączenia</h2>
           <p>Kolejność, której się trzymamy:</p>
@@ -320,6 +322,7 @@
               <li><a href="https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect">Shopify Help Center: tworzenie przekierowań URL i&nbsp;import z&nbsp;pliku CSV (stan na 16&nbsp;grudnia 2026)</a></li>
               <li><a href="https://support.google.com/webmasters/answer/9370220">Search Console: narzędzie „Zmiana adresu”</a></li>
               <li><a href="https://www.shoper.pl/learn/artykul/opis-import-eksport-csv">Shoper: import i&nbsp;eksport danych za pomocą pliku CSV (aktualizacja 26&nbsp;czerwca 2026)</a></li>
+              <li><a href="https://www.shoper.pl/learn/artykul/zakladka-pozycjonowanie">Shoper: zakładka Pozycjonowanie, domyślny i&nbsp;przyjazny adres URL produktu (aktualizacja 6&nbsp;lipca 2026)</a></li>
               <li><a href="https://help.shopify.com/pl/manual/products/import-export/using-csv">Shopify Help Center: pliki CSV do importu i&nbsp;eksportu produktów</a></li>
             </ol>
           </section>
