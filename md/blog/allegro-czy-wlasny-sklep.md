@@ -13,7 +13,7 @@ Allegro daje klientów od pierwszego dnia i bierze za to prowizję. Własny skle
 
   * 16 listopada 2026
   * 9 min czytania
-  * Zespół Shoprise
+  * Maks z Shoprise
 
 ## W skrócie
 
@@ -178,7 +178,7 @@ Od Allegro, bo nie wymaga wdrożenia ani budżetu reklamowego. Własny sklep do�
   5. [Shopify: cennik dla Polski, plany i opłaty transakcyjne (stan na 16 listopada 2026)](<https://www.shopify.com/pl/pricing>)
   6. [Base: integracja Allegro z Shopify (stan na 16 listopada 2026)](<https://base.com/pl-PL/integracje/allegro/shopify/>)
 
-Zespół Shoprise
+Maks z Shoprise
 
 Projektujemy i wdrażamy sklepy na Shopify i Shoperze oraz strony internetowe dla firm, a klientów sprowadzamy kampaniami Google Ads i Meta Ads. Sami prowadzimy e-commerce, więc piszemy o tym, co sprawdziliśmy w praktyce.
 

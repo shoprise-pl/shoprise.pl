@@ -11,7 +11,7 @@ Obie kampanie biorą produkty z tego samego pliku, ale licytują inaczej i pokaz
 
   * 14 grudnia 2026
   * 7 min czytania
-  * Zespół Shoprise
+  * Maks z Shoprise
 
 
 
@@ -157,7 +157,7 @@ Tak. Obie biorą produkty z Merchant Center, więc błędy w tytułach, cenach c
 
 
 
-Zespół Shoprise
+Maks z Shoprise
 
 Projektujemy i wdrażamy sklepy na Shopify i Shoperze oraz strony internetowe dla firm, a klientów sprowadzamy kampaniami Google Ads i Meta Ads. Sami prowadzimy e-commerce, więc piszemy o tym, co sprawdziliśmy w praktyce.
 

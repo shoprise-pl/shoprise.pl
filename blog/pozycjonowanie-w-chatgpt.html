@@ -51,10 +51,13 @@
       "mainEntityOfPage": "https://shoprise.pl/blog/pozycjonowanie-w-chatgpt",
       "url": "https://shoprise.pl/blog/pozycjonowanie-w-chatgpt",
       "author": {
-        "@type": "Organization",
-        "@id": "https://shoprise.pl/#organization",
-        "name": "Shoprise",
-        "url": "https://shoprise.pl/"
+        "@type": "Person",
+        "@id": "https://shoprise.pl/o-nas#maks",
+        "name": "Maks",
+        "url": "https://shoprise.pl/o-nas",
+        "worksFor": {
+          "@id": "https://shoprise.pl/#organization"
+        }
       },
       "publisher": {
         "@type": "Organization",
@@ -95,6 +98,52 @@
           "position": 3,
           "name": "Pozycjonowanie w ChatGPT",
           "item": "https://shoprise.pl/blog/pozycjonowanie-w-chatgpt"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://shoprise.pl/blog/pozycjonowanie-w-chatgpt#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Jak pozycjonować się w ChatGPT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nie ma formularza ani płatnej opcji. ChatGPT poleca firmy, które znajdzie w wyszukiwarce i o których przeczyta konkretne informacje. W praktyce: nie blokuj robota OAI-SearchBot, zadbaj o obecność strony w Google i w Bing, pisz z liczbami i faktami, uzupełnij dane produktów i zbieraj prawdziwe opinie."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Czy ChatGPT korzysta z wyników Bing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tak, między innymi. OpenAI podaje, że wyszukiwarka w ChatGPT korzysta z własnego robota OAI-SearchBot i z zewnętrznych dostawców wyników, wśród których wymienia Bing. Dlatego warto dodać stronę do Bing Webmaster Tools. Jak to zrobić, opisujemy w poradniku o Bing AI i Copilocie."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Czy za miejsce w odpowiedziach ChatGPT można zapłacić?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nie. ChatGPT sam wybiera firmy i produkty, które poleca. Reklamy, które OpenAI wprowadza w ChatGPT, są wyświetlane osobno i według firmy nie wpływają na odpowiedzi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Czy blokada GPTBot usuwa stronę z odpowiedzi ChatGPT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nie. GPTBot zbiera teksty do trenowania modeli, a wyniki wyszukiwania w ChatGPT zależą od robota OAI-SearchBot. OpenAI podaje, że ustawienia obu robotów działają niezależnie."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Jak sprawdzić, czy AI poleca moją firmę?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "W GA4 obserwuj wejścia ze źródła chatgpt.com, a w Bing Webmaster Tools raport AI Performance z cytowaniami w Copilocie. Raz w miesiącu zadaj ChatGPT, Gemini i Copilotowi 10–20 pytań swoich klientów i zapisz, kogo polecają."
+          }
         }
       ]
     }
@@ -163,7 +212,7 @@
           <ul class="post-meta" role="list">
               <li><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg><time datetime="2026-10-26">26 października 2026</time></li>
               <li><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>11&nbsp;min czytania</li>
-              <li><svg class="ic" aria-hidden="true"><use href="#i-user"/></svg>Zespół Shoprise</li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-user"/></svg><a href="/o-nas">Maks z&nbsp;Shoprise</a></li>
             </ul>
         </div>
       </div>
@@ -354,10 +403,10 @@ Disallow: /</code></pre>
               <li><a href="https://www.bankier.pl/wiadomosc/Kary-za-falszywe-opinie-w-internecie-Jest-decyzja-UOKiK-8457221.html">Bankier.pl: kary UOKiK za fałszywe opinie</a></li>
             </ol>
           </section>
-          <aside class="author-box" aria-label="O autorach">
+          <aside class="author-box" aria-label="O autorze">
             <img src="/assets/futro/logo-s-96.webp" alt="" width="52" height="52" loading="lazy">
             <div>
-              <p class="author-name">Zespół Shoprise</p>
+              <p class="author-name"><a href="/o-nas">Maks z&nbsp;Shoprise</a></p>
               <p>Projektujemy i&nbsp;wdrażamy sklepy na Shopify i&nbsp;Shoperze oraz strony internetowe dla firm, a&nbsp;klientów sprowadzamy kampaniami Google Ads i&nbsp;Meta Ads. Sami prowadzimy e-commerce, więc piszemy o&nbsp;tym, co sprawdziliśmy w&nbsp;praktyce.</p>
             </div>
           </aside>
@@ -450,6 +499,7 @@ Disallow: /</code></pre>
       <nav class="footer-card" aria-labelledby="footer-info">
         <h2 class="footer-title" id="footer-info">Informacje</h2>
         <ul role="list">
+          <li><a href="/o-nas">O nas</a></li>
           <li><a href="/realizacje">Realizacje</a></li>
           <li><a href="/blog/">Blog</a></li>
           <li><a href="/#uslugi">Sklep czy strona?</a></li>

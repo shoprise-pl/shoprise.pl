@@ -13,7 +13,7 @@ Copilot odpowiada na pytania klientów na podstawie tego, co znajdzie w Bing. Po
 
   * 16 listopada 2026
   * 9 min czytania
-  * Zespół Shoprise
+  * Maks z Shoprise
 
 ## W skrócie
 
@@ -193,7 +193,7 @@ W raporcie AI Performance w Bing Webmaster Tools. Pokazuje liczbę cytowań, cyt
   9. [Bing: osobne ustawienia trenowania i ugruntowania (30 października 2026)](<https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/>)
   10. [OpenAI: ChatGPT search (dostawcy wyników wyszukiwania, w tym Bing)](<https://help.openai.com/en/articles/9237897-chatgpt-search>)
 
-Zespół Shoprise
+Maks z Shoprise
 
 Projektujemy i wdrażamy sklepy na Shopify i Shoperze oraz strony internetowe dla firm, a klientów sprowadzamy kampaniami Google Ads i Meta Ads. Sami prowadzimy e-commerce, więc piszemy o tym, co sprawdziliśmy w praktyce.
 

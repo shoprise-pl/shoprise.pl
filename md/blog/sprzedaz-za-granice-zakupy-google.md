@@ -13,7 +13,7 @@ Zanim wybierzesz kraj, sprawdź, czy da się w nim pokazać produkty w Zakupach 
 
   * 16 listopada 2026
   * 11 min czytania
-  * Zespół Shoprise
+  * Maks z Shoprise
 
 ## W skrócie
 
@@ -199,7 +199,7 @@ Na Shopify nie. Wersję krajową z własną domeną i walutą prowadzisz z tego 
   25. [Komisja Europejska: One Stop Shop i próg 10 000 euro](<https://vat-one-stop-shop.ec.europa.eu/one-stop-shop_en>)
   26. [Shopify Help Center: domeny międzynarodowe (stan na 16 listopada 2026)](<https://help.shopify.com/en/manual/domains/managing-domains/international-domains>)
 
-Zespół Shoprise
+Maks z Shoprise
 
 Projektujemy i wdrażamy sklepy na Shopify i Shoperze oraz strony internetowe dla firm, a klientów sprowadzamy kampaniami Google Ads i Meta Ads. Sami prowadzimy e-commerce, więc piszemy o tym, co sprawdziliśmy w praktyce.
 

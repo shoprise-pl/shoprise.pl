@@ -11,7 +11,7 @@ Asystenci AI nie tylko podpowiadają, co kupić. Coraz częściej mogą też zł
 
   * 26 października 2026, aktualizacja 15 grudnia 2026
   * 12 min czytania
-  * Zespół Shoprise
+  * Maks z Shoprise
 
 
 
@@ -225,7 +225,7 @@ Nie po to, żeby polecały go ChatGPT, Gemini czy Copilot. Do tego potrzebne są
 
 
 
-Zespół Shoprise
+Maks z Shoprise
 
 Projektujemy i wdrażamy sklepy na Shopify i Shoperze oraz strony internetowe dla firm, a klientów sprowadzamy kampaniami Google Ads i Meta Ads. Sami prowadzimy e-commerce, więc piszemy o tym, co sprawdziliśmy w praktyce.
 

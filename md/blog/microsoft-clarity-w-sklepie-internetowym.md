@@ -13,7 +13,7 @@ Bezpłatne narzędzie Microsoftu pokazuje, co klienci robią na karcie produktu:
 
   * 16 listopada 2026
   * 10 min czytania
-  * Zespół Shoprise
+  * Maks z Shoprise
 
 ## W skrócie
 
@@ -169,7 +169,7 @@ Tak, jeśli masz klientów z EOG, Wielkiej Brytanii lub Szwajcarii. Bez sygnału
   9. [Microsoft Learn: wskaźniki Clarity, m.in. rage clicks, dead clicks, quick backs (aktualizacja 1 grudnia 2025)](<https://learn.microsoft.com/en-us/clarity/insights/semantic-metrics>)
   10. [Microsoft Learn: kanały AIPlatform i PaidAIPlatform w Clarity (aktualizacja 23 września 2025)](<https://learn.microsoft.com/en-us/clarity/insights/ai-channel-group>)
 
-Zespół Shoprise
+Maks z Shoprise
 
 Projektujemy i wdrażamy sklepy na Shopify i Shoperze oraz strony internetowe dla firm, a klientów sprowadzamy kampaniami Google Ads i Meta Ads. Sami prowadzimy e-commerce, więc piszemy o tym, co sprawdziliśmy w praktyce.
 

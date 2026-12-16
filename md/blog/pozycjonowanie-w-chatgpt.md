@@ -13,7 +13,7 @@ Coraz więcej osób pyta ChatGPT albo Gemini, gdzie kupić sofę i kto zrobi str
 
   * 26 października 2026
   * 11 min czytania
-  * Zespół Shoprise
+  * Maks z Shoprise
 
 ## W skrócie
 
@@ -192,7 +192,7 @@ W GA4 obserwuj wejścia ze źródła chatgpt.com, a w Bing Webmaster Tools rapor
   22. [Google: nowe ustawienia dla właścicieli witryn w Search Console (2026)](<https://blog.google/products-and-platforms/products/search/new-controls-website-owners/>)
   23. [Bankier.pl: kary UOKiK za fałszywe opinie](<https://www.bankier.pl/wiadomosc/Kary-za-falszywe-opinie-w-internecie-Jest-decyzja-UOKiK-8457221.html>)
 
-Zespół Shoprise
+Maks z Shoprise
 
 Projektujemy i wdrażamy sklepy na Shopify i Shoperze oraz strony internetowe dla firm, a klientów sprowadzamy kampaniami Google Ads i Meta Ads. Sami prowadzimy e-commerce, więc piszemy o tym, co sprawdziliśmy w praktyce.
 

@@ -13,7 +13,7 @@ Czeski klient szuka także w Seznamie, porównuje oferty w Heurece i odbiera pac
 
   * 16 listopada 2026
   * 9 min czytania
-  * Zespół Shoprise
+  * Maks z Shoprise
 
 ## W skrócie
 
@@ -182,7 +182,7 @@ To pytanie do księgowej, nie do agencji. Punkt wyjścia to roczny próg 10 000 
   10. [Google Merchant Center: obsługiwane kraje, języki i waluty (stan na 16 listopada 2026)](<https://support.google.com/merchants/answer/160637>)
   11. [Komisja Europejska: One Stop Shop i próg 10 000 euro (zasady od 1 lipca 2021)](<https://vat-one-stop-shop.ec.europa.eu/one-stop-shop_en>)
 
-Zespół Shoprise
+Maks z Shoprise
 
 Projektujemy i wdrażamy sklepy na Shopify i Shoperze oraz strony internetowe dla firm, a klientów sprowadzamy kampaniami Google Ads i Meta Ads. Sami prowadzimy e-commerce, więc piszemy o tym, co sprawdziliśmy w praktyce.
 

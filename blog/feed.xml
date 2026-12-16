@@ -5,8 +5,16 @@
   <link>https://shoprise.pl/blog/</link>
   <description>Jak klienci znajdują sklepy i firmy w Google, ChatGPT i odpowiedziach AI. SEO, AEO, GEO i zakupy przez agentów AI, konkretnie i ze źródłami.</description>
   <language>pl-PL</language>
-  <lastBuildDate>Mon, 14 Dec 2026 23:30:00 +0100</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 15:00:00 +0100</lastBuildDate>
   <atom:link href="https://shoprise.pl/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Asystent zakupowy AI w sklepie internetowym: co potrafi i jak go uruchomić</title>
+    <link>https://shoprise.pl/blog/asystent-zakupowy-ai-w-sklepie</link>
+    <guid isPermaLink="true">https://shoprise.pl/blog/asystent-zakupowy-ai-w-sklepie</guid>
+    <pubDate>Wed, 16 Dec 2026 15:00:00 +0100</pubDate>
+    <category>SEO i AI</category>
+    <description>Asystent zakupowy AI w sklepie: czym różni się od chatbota, jak włączyć agenta Inbox w Shopify, jakie dane przygotować i co mówi AI Act o rozmowie z botem.</description>
+  </item>
   <item>
     <title>Performance Max czy kampania produktowa: co wybrać w małym sklepie</title>
     <link>https://shoprise.pl/blog/performance-max-czy-kampania-produktowa</link>

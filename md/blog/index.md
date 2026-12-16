@@ -15,6 +15,13 @@ Piszemy o tym, jak klienci znajdują sklepy i firmy: w Google, w ChatGPT i w odp
   * AI Overviews
   * Zakupy przez AI
 
+## [Asystent zakupowy AI w sklepie internetowym: co potrafi i jak go uruchomić](<https://shoprise.pl/blog/asystent-zakupowy-ai-w-sklepie>)
+
+Czym różni się od chatbota, jak włączyć agenta Inbox w Shopify, jakie dane przygotować i co mówi AI Act o rozmowie z botem.
+
+  * 16 grudnia 2026
+  * 6 min czytania
+
 ## [Allegro czy własny sklep internetowy: ile kosztuje sprzedaż i kiedy mieć oba](<https://shoprise.pl/blog/allegro-czy-wlasny-sklep>)
 
 Prowizje Allegro i opłaty Shopify na liczbach, zasady dotyczące danych klientów i sposób na połączenie obu kanałów jednym magazynem.

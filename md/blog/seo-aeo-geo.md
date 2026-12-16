@@ -13,7 +13,7 @@ Klienci pytają już nie tylko Google, ale też ChatGPT i Gemini. Wyjaśniamy tr
 
   * 26 października 2026
   * 10 min czytania
-  * Zespół Shoprise
+  * Maks z Shoprise
 
 ## W skrócie
 
@@ -159,7 +159,7 @@ Nie. Google podaje, że do AI Overviews i trybu AI nie trzeba żadnych specjalny
   12. [Google: nowe ustawienia dla właścicieli witryn w Search Console (2026)](<https://blog.google/products-and-platforms/products/search/new-controls-website-owners/>)
   13. [Bing: import witryn z Search Console do Bing Webmaster Tools](<https://blogs.bing.com/webmaster/september-2019/Import-sites-from-Search-Console-to-Bing-Webmaster-Tools>)
 
-Zespół Shoprise
+Maks z Shoprise
 
 Projektujemy i wdrażamy sklepy na Shopify i Shoperze oraz strony internetowe dla firm, a klientów sprowadzamy kampaniami Google Ads i Meta Ads. Sami prowadzimy e-commerce, więc piszemy o tym, co sprawdziliśmy w praktyce.
 

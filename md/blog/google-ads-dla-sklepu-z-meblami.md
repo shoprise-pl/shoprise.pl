@@ -13,7 +13,7 @@ Kampania produktowa pokazuje klientowi dokładnie to, co sklep ma w danych produ
 
   * 16 listopada 2026
   * 9 min czytania
-  * Zespół Shoprise
+  * Maks z Shoprise
 
 ## W skrócie
 
@@ -157,7 +157,7 @@ Do kampanii produktowej tak, bo wymaga produktów z cenami. Kampanię w wyszukiw
   7. [Google Search Central: Core Web Vitals](<https://developers.google.com/search/docs/appearance/core-web-vitals>)
   8. [Shoprise: realizacja sklepu AMOR meble (wyniki PageSpeed Insights z 16 października 2026)](<https://shoprise.pl/realizacje>)
 
-Zespół Shoprise
+Maks z Shoprise
 
 Projektujemy i wdrażamy sklepy na Shopify i Shoperze oraz strony internetowe dla firm, a klientów sprowadzamy kampaniami Google Ads i Meta Ads. Sami prowadzimy e-commerce, więc piszemy o tym, co sprawdziliśmy w praktyce.
 

@@ -13,7 +13,7 @@ Polecamy Shopify. Shoper zostawiamy dla sklepów, które sprzedają tylko w Pols
 
   * 16 listopada 2026
   * 10 min czytania
-  * Zespół Shoprise
+  * Maks z Shoprise
 
 ## W skrócie
 
@@ -180,7 +180,7 @@ Tak, panel administracyjny Shopify ma polską wersję językową. Bezpłatną in
   14. [Store Leads: sklepy Shopify w Polsce (6 listopada 2026)](<https://storeleads.app/reports/shopify/PL/top-stores>)
   15. [Store Leads: sklepy Shoper w Polsce (13 listopada 2026)](<https://storeleads.app/reports/shoper/PL/top-stores>)
 
-Zespół Shoprise
+Maks z Shoprise
 
 Projektujemy i wdrażamy sklepy na Shopify i Shoperze oraz strony internetowe dla firm, a klientów sprowadzamy kampaniami Google Ads i Meta Ads. Sami prowadzimy e-commerce, więc piszemy o tym, co sprawdziliśmy w praktyce.
 

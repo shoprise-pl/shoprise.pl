@@ -51,10 +51,13 @@
       "mainEntityOfPage": "https://shoprise.pl/blog/allegro-czy-wlasny-sklep",
       "url": "https://shoprise.pl/blog/allegro-czy-wlasny-sklep",
       "author": {
-        "@type": "Organization",
-        "@id": "https://shoprise.pl/#organization",
-        "name": "Shoprise",
-        "url": "https://shoprise.pl/"
+        "@type": "Person",
+        "@id": "https://shoprise.pl/o-nas#maks",
+        "name": "Maks",
+        "url": "https://shoprise.pl/o-nas",
+        "worksFor": {
+          "@id": "https://shoprise.pl/#organization"
+        }
       },
       "publisher": {
         "@type": "Organization",
@@ -95,6 +98,52 @@
           "position": 3,
           "name": "Allegro czy własny sklep",
           "item": "https://shoprise.pl/blog/allegro-czy-wlasny-sklep"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://shoprise.pl/blog/allegro-czy-wlasny-sklep#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Czy własny sklep jest tańszy niż Allegro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Opłaty od sprzedaży są niższe: BLIK w Shopify Payments kosztuje 1,3% + 1,20 zł, a prowizja Allegro w dziale Dom i ogród od 4,5% do 11% netto. We własnym sklepie płacisz jednak za sprowadzenie klienta. O wyniku decyduje koszt reklamy na jedno zamówienie (stan na listopad 2026)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Czy mogę wysłać klientom z Allegro ulotkę z adresem sklepu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Zasady Allegro zabraniają proponowania kupującym transakcji poza serwisem i używania ich danych do promocji poza Allegro. Ulotek strona pomocy nie wymienia wprost, więc nie rozstrzygamy tego za Allegro. Zanim cokolwiek dołożysz do paczki, zapytaj Allegro albo prawnika."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ile osób kupuje na Allegro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "W wynikach za II kwartał 2026 roku, opublikowanych 17 września 2026, Allegro podało 15,6 mln aktywnych kupujących w Polsce i 5,3 mln za granicą."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Czy da się prowadzić Allegro i sklep z jednego magazynu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tak. Systemy takie jak Base synchronizują oferty, ceny i stany między Allegro a Shopify i zbierają zamówienia z obu kanałów w jednym panelu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Od czego zacząć, jeśli mam mały budżet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Od Allegro, bo nie wymaga wdrożenia ani budżetu reklamowego. Własny sklep dołóż, kiedy wiesz, które produkty się sprzedają, i masz pieniądze na pierwsze kampanie albo czas na treści."
+          }
         }
       ]
     }
@@ -163,7 +212,7 @@
           <ul class="post-meta" role="list">
               <li><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg><time datetime="2026-11-16">16 listopada 2026</time></li>
               <li><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>9&nbsp;min czytania</li>
-              <li><svg class="ic" aria-hidden="true"><use href="#i-user"/></svg>Zespół Shoprise</li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-user"/></svg><a href="/o-nas">Maks z&nbsp;Shoprise</a></li>
             </ul>
         </div>
       </div>
@@ -340,10 +389,10 @@
               <li><a href="https://base.com/pl-PL/integracje/allegro/shopify/">Base: integracja Allegro z&nbsp;Shopify (stan na 16 listopada 2026)</a></li>
             </ol>
           </section>
-          <aside class="author-box" aria-label="O autorach">
+          <aside class="author-box" aria-label="O autorze">
             <img src="/assets/futro/logo-s-96.webp" alt="" width="52" height="52" loading="lazy">
             <div>
-              <p class="author-name">Zespół Shoprise</p>
+              <p class="author-name"><a href="/o-nas">Maks z&nbsp;Shoprise</a></p>
               <p>Projektujemy i&nbsp;wdrażamy sklepy na Shopify i&nbsp;Shoperze oraz strony internetowe dla firm, a&nbsp;klientów sprowadzamy kampaniami Google Ads i&nbsp;Meta Ads. Sami prowadzimy e-commerce, więc piszemy o&nbsp;tym, co sprawdziliśmy w&nbsp;praktyce.</p>
             </div>
           </aside>
@@ -436,6 +485,7 @@
       <nav class="footer-card" aria-labelledby="footer-info">
         <h2 class="footer-title" id="footer-info">Informacje</h2>
         <ul role="list">
+          <li><a href="/o-nas">O nas</a></li>
           <li><a href="/realizacje">Realizacje</a></li>
           <li><a href="/blog/">Blog</a></li>
           <li><a href="/#uslugi">Sklep czy strona?</a></li>

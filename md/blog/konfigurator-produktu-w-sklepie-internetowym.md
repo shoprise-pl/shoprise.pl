@@ -13,7 +13,7 @@ Konfigurator z jednego produktu robi większe zamówienie, ale nie każdy produk
 
   * 16 listopada 2026
   * 8 min czytania
-  * Zespół Shoprise
+  * Maks z Shoprise
 
 ## W skrócie
 
@@ -169,7 +169,7 @@ Reklama pokaże cenę jednego wariantu z pliku produktowego. Konfigurator dział
   5. [Shopify Help Center: aplikacja Combined Listings (stan na 16 listopada 2026)](<https://help.shopify.com/en/manual/products/combined-listings-app>)
   6. [AMOR meble: łóżko tapicerowane SETA, konfigurator (ceny z 26 października 2026)](<https://amormeble.pl/products/lozko-tapicerowane-seta-160>)
 
-Zespół Shoprise
+Maks z Shoprise
 
 Projektujemy i wdrażamy sklepy na Shopify i Shoperze oraz strony internetowe dla firm, a klientów sprowadzamy kampaniami Google Ads i Meta Ads. Sami prowadzimy e-commerce, więc piszemy o tym, co sprawdziliśmy w praktyce.
 

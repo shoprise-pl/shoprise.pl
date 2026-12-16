@@ -9,15 +9,16 @@ Platformy
 
 Abonament od 79 zł miesięcznie to dopiero początek rachunku. Liczymy prowizje od płatności, motyw, aplikacje i domenę na oficjalnym cenniku Shopify dla Polski.
 
-  * 16 listopada 2026, aktualizacja 15 grudnia 2026
+  * 16 listopada 2026, aktualizacja 16 grudnia 2026
   * 7 min czytania
-  * Zespół Shoprise
+  * Maks z Shoprise
 
 
 
 Spis treści
 
   1. Cennik Shopify: plany w złotych
+  2. Co zawiera plan Shopify Basic
   2. Prowizje od płatności
   3. Przykład: 100 zamówień po 300 zł
   4. Policz koszt dla swojego sklepu
@@ -63,6 +64,20 @@ Okres próbny trwa 3 dni i nie wymaga podania karty. Potem przez 3 miesiące pł
 Plany różnią się też liczbą kont dla pracowników. Basic nie ma dodatkowych kont, Grow ma ich 5, a Advanced 15. Każdy z tych trzech planów obsługuje 10 lokalizacji magazynowych.
 
 Płatność za rok z góry obniża abonament Basic ze 109 do 79 zł miesięcznie. W skali roku to 948 zł zamiast 1308 zł, czyli 360 zł mniej.
+
+## Co zawiera plan Shopify Basic
+
+Basic to najtańszy plan w cenniku dla Polski i zwykle wystarcza na start. Według strony cennika Shopify (stan na 9 grudnia 2026) obejmuje:
+
+  * sklep online z szablonami i nieograniczoną liczbą produktów,
+  * hosting bez limitu, własną domenę i darmowy certyfikat SSL,
+  * Shopify Payments z analizą oszustw,
+  * 10 lokalizacji magazynowych,
+  * Shopify Markets: ceny w lokalnych walutach i lokalne metody płatności,
+  * kody rabatowe, karty podarunkowe i automatyzacje marketingowe,
+  * ponad 200 raportów i pomoc techniczną na czacie przez całą dobę.
+
+Czego w Basic nie ma: dodatkowych kont dla pracowników. Możesz za to zapraszać zewnętrznych współpracowników, np. agencję. Możliwości zmiany wyglądu ścieżki zakupu są w tym planie ograniczone.
 
 ## Prowizje od płatności
 
@@ -191,7 +206,7 @@ Zwykle nie platforma, tylko pozyskanie klientów: reklama i treści. W naszym pr
 
 
 
-Zespół Shoprise
+Maks z Shoprise
 
 Projektujemy i wdrażamy sklepy na Shopify i Shoperze oraz strony internetowe dla firm, a klientów sprowadzamy kampaniami Google Ads i Meta Ads. Sami prowadzimy e-commerce, więc piszemy o tym, co sprawdziliśmy w praktyce.
 
