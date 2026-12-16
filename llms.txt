@@ -27,6 +27,10 @@ Każda strona ma wersję tekstową w Markdownie (linki poniżej), bez skryptów 
 - [Strony internetowe Wieluń: strony i sklepy dla firm](https://shoprise.pl/md/strony-internetowe-wielun.md): Strony firmowe i sklepy internetowe dla firm z Wielunia i okolic: wizytówka Google, formularz, płatności i dostawy. Bezpłatna wycena. Strona: https://shoprise.pl/strony-internetowe-wielun
 - [Strony internetowe Kępno: strony i sklepy dla firm](https://shoprise.pl/md/strony-internetowe-kepno.md): Strony firmowe i sklepy internetowe dla firm z Kępna i okolic: wizytówka Google, formularz, płatności i dostawy. Bezpłatna wycena. Strona: https://shoprise.pl/strony-internetowe-kepno
 
+## English
+
+- [Shoprise in English](https://shoprise.pl/en/): English versions of the home page, services, pricing, case study and about pages.
+
 ## Blog
 
 - [Where Google Shopping works in Europe (English)](https://shoprise.pl/en/google-shopping-europe-countries): Google Shopping is missing in 9 of 27 EU countries, including Lithuania, Latvia and Croatia. A country map plus payment and delivery habits in selected markets.

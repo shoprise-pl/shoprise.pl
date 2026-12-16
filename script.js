@@ -1,3 +1,4 @@
+var SR_EN = (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
 /* Shoprise — czysty adres, menu mobilne, pasek szybkiego kontaktu, zgoda na statystyki (Clarity) i formularz (Formspree). */
 (() => {
   /* ---------- Czysty adres ----------
@@ -112,11 +113,11 @@
     consentBox.className = 'consent';
     consentBox.setAttribute('aria-labelledby', 'consent-title');
     consentBox.innerHTML =
-      '<h2 class="consent-title" id="consent-title" tabindex="-1">Pliki cookies</h2>' +
-      '<p>Używamy plików cookies do statystyk odwiedzin. Szczegóły w&nbsp;<a href="/polityka-prywatnosci">polityce prywatności</a>.</p>' +
+      '<h2 class="consent-title" id="consent-title" tabindex="-1">' + (SR_EN ? 'Cookies' : 'Pliki cookies') + '</h2>' +
+      (SR_EN ? '<p>We use cookies for visit statistics. Details in the <a href="/polityka-prywatnosci">privacy policy</a> (in Polish).</p>' : '<p>Używamy plików cookies do statystyk odwiedzin. Szczegóły w&nbsp;<a href="/polityka-prywatnosci">polityce prywatności</a>.</p>') +
       '<div class="consent-actions">' +
-      '<button type="button" class="btn btn-primary" data-consent="yes">Akceptuję</button>' +
-      '<button type="button" class="btn" data-consent="no">Odrzucam</button>' +
+      '<button type="button" class="btn btn-primary" data-consent="yes">' + (SR_EN ? 'Accept' : 'Akceptuję') + '</button>' +
+      '<button type="button" class="btn" data-consent="no">' + (SR_EN ? 'Decline' : 'Odrzucam') + '</button>' +
       '</div>';
     document.body.appendChild(consentBox);
     const close = () => { consentBox.remove(); consentBox = null; };
@@ -151,14 +152,14 @@
   // Przyciski „Zapytaj o wycenę” na podstronach przekazują zakres: ?pakiet=Sklep%20Pro#kontakt
   const pkg = new URLSearchParams(window.location.search).get('pakiet');
   if (pkg && message && !message.value) {
-    message.value = `Interesuje mnie zakres „${pkg.slice(0, 60)}”. `;
+    message.value = SR_EN ? `I am interested in: ${pkg.slice(0, 60)}. ` : `Interesuje mnie zakres „${pkg.slice(0, 60)}”. `;
   }
 
   const messages = {
-    name: 'Wpisz imię albo nazwę firmy.',
-    contact: 'Podaj e-mail albo numer telefonu, żebyśmy mogli odpisać.',
-    contactFormat: 'To nie wygląda na e-mail ani numer telefonu. Sprawdź, czy nie brakuje znaku.',
-    message: 'Napisz w kilku słowach, co sprzedajesz.'
+    name: SR_EN ? 'Enter your name or company name.' : 'Wpisz imię albo nazwę firmy.',
+    contact: SR_EN ? 'Enter an e-mail or phone number so we can reply.' : 'Podaj e-mail albo numer telefonu, żebyśmy mogli odpisać.',
+    contactFormat: SR_EN ? 'This does not look like an e-mail or phone number. Check for a missing character.' : 'To nie wygląda na e-mail ani numer telefonu. Sprawdź, czy nie brakuje znaku.',
+    message: SR_EN ? 'Tell us in a few words what you sell.' : 'Napisz w kilku słowach, co sprzedajesz.'
   };
 
   const looksLikeContact = (v) =>
@@ -214,7 +215,7 @@
     if (invalid.length) { invalid[0].focus(); return; }
 
     button.disabled = true;
-    button.textContent = 'Wysyłanie…';
+    button.textContent = SR_EN ? 'Sending…' : 'Wysyłanie…';
     status.hidden = true;
 
     try {
@@ -225,13 +226,13 @@
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       form.reset();
-      button.textContent = 'Zapytanie wysłane';
-      setStatus('ok', 'Dzięki, zapytanie dotarło. Odpiszemy w ciągu 24 godzin.');
+      button.textContent = SR_EN ? 'Enquiry sent' : 'Zapytanie wysłane';
+      setStatus('ok', SR_EN ? 'Thanks, your enquiry has arrived. We reply within 24 hours.' : 'Dzięki, zapytanie dotarło. Odpiszemy w ciągu 24 godzin.');
       if (window.clarity) window.clarity('event', 'zapytanie_wyslane');
     } catch (err) {
       button.disabled = false;
       button.textContent = buttonLabel;
-      setStatus('error', 'Nie udało się wysłać zapytania. Spróbuj jeszcze raz albo napisz na <a href="mailto:biuro@shoprise.pl">biuro@shoprise.pl</a>.');
+      setStatus('error', SR_EN ? 'Could not send the enquiry. Try again or write to <a href="mailto:biuro@shoprise.pl">biuro@shoprise.pl</a>.' : 'Nie udało się wysłać zapytania. Spróbuj jeszcze raz albo napisz na <a href="mailto:biuro@shoprise.pl">biuro@shoprise.pl</a>.');
     }
   });
 })();
