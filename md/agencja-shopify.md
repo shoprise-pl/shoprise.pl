@@ -53,6 +53,8 @@ Nasza realizacja
 
 Sklep z meblami do salonu, jadalni i sypialni: karty produktów z wymiarami i rysunkami technicznymi, konfigurator łóżka, poradnik zakupowy pod SEO oraz pomiar w GA4 i Google Ads. Czeska wersja działa na osobnej domenie, z cenami w koronach, a produkty i zamówienia prowadzi się w tym samym panelu.
 
+Zobacz, co robimy dla [sklepów meblowych na Shopify](https://shoprise.pl/agencja-shopify-meble).
+
 [Zobacz całą realizację](https://shoprise.pl/realizacje) [Otwórz amormeble.pl  (otwiera się w nowej karcie)](https://amormeble.pl/)
 
 ## Kiedy Shopify, a kiedy nie
