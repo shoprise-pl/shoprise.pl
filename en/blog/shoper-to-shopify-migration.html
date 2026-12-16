@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Moving from Shoper to Shopify without losing rankings — Shoprise</title>
+<meta content="Moving from Shoper to Shopify step by step: URL map, 301 redirects, CSV import, Search Console and the list of URLs Shopify will not redirect." name="description"/>
+
+<link href="https://shoprise.pl/en/blog/shoper-to-shopify-migration" rel="canonical"/>
+<link href="https://shoprise.pl/blog/migracja-z-shopera-na-shopify" hreflang="pl" rel="alternate"/>
+<link href="https://shoprise.pl/en/blog/shoper-to-shopify-migration" hreflang="en" rel="alternate"/>
+<link href="https://shoprise.pl/blog/migracja-z-shopera-na-shopify" hreflang="x-default" rel="alternate"/>
+<meta content="#1A1A1A" name="theme-color"/>
+<meta content="light" name="color-scheme"/>
+<meta content="article" property="og:type"/>
+<meta content="en_GB" property="og:locale"/>
+<meta content="Shoprise" property="og:site_name"/>
+<meta content="Moving a store from Shoper to Shopify: how not to lose your Google rankings" property="og:title"/>
+<meta content="Moving from Shoper to Shopify step by step: URL map, 301 redirects, CSV import, Search Console and the list of URLs Shopify will not redirect." property="og:description"/>
+<meta content="https://shoprise.pl/en/blog/shoper-to-shopify-migration" property="og:url"/>
+<meta content="https://shoprise.pl/assets/blog/migracja-z-shopera-na-shopify.png?v=1" property="og:image"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Moving from Shoper to Shopify. Shoprise blog" property="og:image:alt"/>
+<meta content="2026-12-16" property="article:published_time"/>
+<meta content="2026-12-16" property="article:modified_time"/>
+<meta content="Platforms" property="article:section"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://shoprise.pl/assets/blog/migracja-z-shopera-na-shopify.png?v=1" name="twitter:image"/>
+<link href="/favicon.ico?v=3" rel="icon" sizes="32x32"/>
+<link href="/assets/futro/favicon-48.png?v=3" rel="icon" sizes="48x48" type="image/png"/>
+<link href="/shoprise_favicon_180.png?v=3" rel="apple-touch-icon"/>
+<link href="https://shoprise.pl/blog/feed.xml" rel="alternate" title="Shoprise blog" type="application/rss+xml"/>
+<link as="font" crossorigin="" href="/fonts/archivo.woff2" rel="preload" type="font/woff2"/>
+<link href="/sub.min.css?v=20261215-1" rel="stylesheet"/>
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://shoprise.pl/en/blog/shoper-to-shopify-migration#post",
+      "headline": "Moving a store from Shoper to Shopify: how not to lose your Google rankings",
+      "description": "Moving from Shoper to Shopify step by step: URL map, 301 redirects, CSV import, Search Console and the list of URLs Shopify will not redirect.",
+      "image": "https://shoprise.pl/assets/blog/migracja-z-shopera-na-shopify.png?v=1",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "inLanguage": "en",
+      "wordCount": 955,
+      "articleSection": "Platforms",
+      "keywords": "Shoper to Shopify migration, moving a store, 301 redirects, Shopify, Shoper, Search Console, SEO",
+      "mainEntityOfPage": "https://shoprise.pl/en/blog/shoper-to-shopify-migration",
+      "url": "https://shoprise.pl/en/blog/shoper-to-shopify-migration",
+      "author": {
+        "@type": "Person",
+        "@id": "https://shoprise.pl/o-nas#maks",
+        "name": "Maks",
+        "url": "https://shoprise.pl/o-nas",
+        "worksFor": {
+          "@id": "https://shoprise.pl/#organization"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://shoprise.pl/#organization",
+        "name": "Shoprise",
+        "url": "https://shoprise.pl/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://shoprise.pl/assets/marka/shoprise-znak-512.png",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://shoprise.pl/blog/#blog",
+        "name": "Shoprise blog",
+        "url": "https://shoprise.pl/blog/"
+      },
+      "translationOfWork": {
+        "@id": "https://shoprise.pl/blog/migracja-z-shopera-na-shopify#post"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shoprise.pl/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://shoprise.pl/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Moving from Shoper to Shopify",
+          "item": "https://shoprise.pl/en/blog/shoper-to-shopify-migration"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://shoprise.pl/en/blog/shoper-to-shopify-migration#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Will I lose Google rankings after moving from Shoper to Shopify?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You do not have to. Google states that 301 redirects do not cause a loss of PageRank, but warns of temporary ranking fluctuations during a move. Lasting drops usually come from URLs without redirects."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should I keep 301 redirects?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At least a year. Google advises keeping them as long as possible, also for users who have old links."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I redirect all old URLs to the home page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is not worth it. Google writes that redirecting many old URLs to one unrelated page may be treated as a soft 404. Each URL should lead to its equivalent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many redirects can you add in Shopify?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Up to 100,000 per store, and up to 200 million on the Shopify Plus plan (Shopify Help, as of 16 December 2026). They can be imported from a CSV file."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to report a change of address in Search Console?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, if the domain stays the same. The Change of Address tool is for moves between domains. When only the paths change, redirects and a new sitemap are enough."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<svg aria-hidden="true" class="sprite" focusable="false">
+<symbol id="i-arrow" viewbox="0 0 24 24"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></symbol>
+<symbol id="i-up" viewbox="0 0 24 24"><path d="M12 19V5"></path><path d="m5 12 7-7 7 7"></path></symbol>
+<symbol id="i-arrow-up" viewbox="0 0 24 24"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></symbol>
+<symbol id="i-check" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></symbol>
+<symbol id="i-search" viewbox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></symbol>
+<symbol id="i-cart" viewbox="0 0 24 24"><path d="M3 4h2.2l2.2 10.6a1.6 1.6 0 0 0 1.6 1.3h8.4a1.6 1.6 0 0 0 1.5-1.2L20.8 8H6.1"></path><circle cx="10" cy="20" r="1.3"></circle><circle cx="17" cy="20" r="1.3"></circle></symbol>
+<symbol id="i-chart" viewbox="0 0 24 24"><path d="M3 3v18h18"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></symbol>
+<symbol id="i-doc" viewbox="0 0 24 24"><path d="M14.5 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V7.5Z"></path><path d="M14 3v5h5"></path><path d="M9 13h6M9 17h6"></path></symbol>
+<symbol id="i-calendar" viewbox="0 0 24 24"><rect height="16" rx="2" width="18" x="3" y="5"></rect><path d="M16 3v4M8 3v4M3 10h18"></path></symbol>
+<symbol id="i-clock" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></symbol>
+<symbol id="i-user" viewbox="0 0 24 24"><circle cx="12" cy="8" r="4"></circle><path d="M4.5 21a7.5 7.5 0 0 1 15 0"></path></symbol>
+<symbol id="i-shield" viewbox="0 0 24 24"><path d="M12 21.5s7.5-3.7 7.5-9.5V5.5L12 2.8 4.5 5.5V12c0 5.8 7.5 9.5 7.5 9.5Z"></path><path d="m9 12 2 2 4-4"></path></symbol>
+<symbol id="i-sparkle" viewbox="0 0 24 24"><path d="M11 3.5 12.9 9l5.6 1.9-5.6 1.9L11 18.3l-1.9-5.5-5.6-1.9L9.1 9Z"></path><path d="M18.5 15.5v5M16 18h5"></path></symbol>
+<symbol id="i-bot" viewbox="0 0 24 24"><rect height="11.5" rx="2.5" width="15" x="4.5" y="8"></rect><path d="M12 8V4.8"></path><circle cx="12" cy="3.6" r="1.1"></circle><path d="M9.2 13.2h.01M14.8 13.2h.01"></path><path d="M9.5 16.4h5"></path><path d="M2.5 12.5v3M21.5 12.5v3"></path></symbol>
+<symbol id="i-phone" viewbox="0 0 24 24"><path d="M21.5 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.6 4.2 2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7.6 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"></path></symbol>
+<symbol id="i-burst" viewbox="0 0 100 100"><polygon points="50.0,2.0 58.5,13.0 70.8,6.8 73.7,20.3 87.5,20.1 84.2,33.5 96.8,39.3 88.0,50.0 96.8,60.7 84.2,66.5 87.5,79.9 73.7,79.7 70.8,93.2 58.5,87.0 50.0,98.0 41.5,87.0 29.2,93.2 26.3,79.7 12.5,79.9 15.8,66.5 3.2,60.7 12.0,50.0 3.2,39.3 15.8,33.5 12.5,20.1 26.3,20.3 29.2,6.8 41.5,13.0" vector-effect="non-scaling-stroke"></polygon></symbol>
+</svg>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-menu="closed" data-scrolled="false">
+<div class="bar">
+<a aria-label="Shoprise, home page" class="brand" href="/en/"><img alt="" height="40" src="/assets/futro/logo-s-96.webp" width="40"/><span>Shoprise</span></a>
+<button aria-controls="site-nav" aria-expanded="false" class="menu-toggle" type="button"><span aria-hidden="true" class="menu-icon"></span><span class="menu-toggle-label">Menu</span></button>
+<nav aria-label="Main" class="site-nav" id="site-nav">
+<ul class="nav-list" role="list">
+<li><a href="/en/online-stores">Online stores</a></li>
+<li><a href="/en/websites">Websites</a></li>
+<li><a href="/en/google-ads">Google Ads</a></li>
+<li><a href="/en/meta-ads">Meta Ads</a></li>
+<li><a href="/en/case-study">Case study</a></li>
+<li><a aria-current="true" href="/en/blog/">Blog</a></li>
+<li><a href="/en/#wycena">Pricing</a></li>
+<li><a href="/en/#faq">FAQ</a></li>
+
+<li><a href="/blog/migracja-z-shopera-na-shopify" hreflang="pl" lang="pl">Polski</a></li>
+        <li class="nav-cta"><a class="btn btn-primary btn-sm" href="/en/#kontakt">Free quote</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+<article aria-labelledby="page-title" class="post">
+<header class="page-head post-head" style="--head-bg:var(--sky)">
+<div class="wrap">
+<img alt="" class="head-obj" decoding="async" fetchpriority="high" height="720" src="/assets/futro/klucz.webp" width="720"/>
+<div class="page-head-copy">
+<nav aria-label="Breadcrumb" class="breadcrumb">
+<ol role="list">
+<li><a href="/en/">Home</a></li>
+<li><a href="/en/blog/">Blog</a></li>
+<li aria-current="page">Moving from Shoper to Shopify</li>
+</ol>
+</nav>
+<p class="sticker">Platforms</p>
+<h1 id="page-title">Moving a store from Shoper to Shopify: how not to lose your Google rankings</h1>
+<p class="lead">Google rankings are lost by changing URLs without redirects, not by changing platform. We describe the order of work based on Google's and Shopify's documentation.</p>
+<ul class="post-meta" role="list">
+<li><svg aria-hidden="true" class="ic"><use href="#i-calendar"></use></svg><time datetime="2026-12-16">16 December 2026</time></li>
+<li><svg aria-hidden="true" class="ic"><use href="#i-clock"></use></svg>6 min read</li>
+<li><svg aria-hidden="true" class="ic"><use href="#i-user"></use></svg><a href="/en/about">Maks, Shoprise</a></li>
+</ul>
+</div>
+</div>
+</header>
+<div class="post-body">
+<div class="wrap post-layout">
+<nav aria-labelledby="toc-title" class="toc">
+<p class="toc-title" id="toc-title">Contents</p>
+<ol role="list">
+<li><a href="#skad-spadki">Where post-migration drops come from</a></li>
+<li><a href="#przed">Before the migration: list the URLs and data</a></li>
+<li><a href="#mapa">The URL map: old URL, new URL</a></li>
+<li><a href="#przekierowania">Redirects in Shopify: what works and what does not</a></li>
+<li><a href="#dzien">Switch-over day</a></li>
+<li><a href="#po">The first weeks after the migration</a></li>
+<li><a href="#pytania">Frequently asked questions</a></li>
+<li><a href="#zrodla">Sources</a></li>
+</ol>
+</nav>
+<div class="prose">
+<div class="tldr">
+<h2 id="w-skrocie">In short</h2>
+<ul>
+<li>Google states that 301 redirects do not cause a loss of PageRank. Rankings drop when old URLs start returning a 404 error.</li>
+<li>Point every old URL to its new equivalent. Redirecting everything to the home page may be treated by Google as an error (soft 404).</li>
+<li>Shopify imports redirects from a CSV file. The limit is 100,000 redirects per store.</li>
+<li>A redirect in Shopify only works from a URL that returns 404. A few path prefixes are blocked, and URLs with parameters may not work.</li>
+<li>Keep the redirects for at least a year. According to Google, ranking fluctuations during a move are normal.</li>
+</ul>
+</div>
+<p>Owners of stores on Shoper (a Polish e-commerce platform) put off changing platform for fear of losing Google traffic. That fear is only justified when the migration ends at moving the products.</p>
+<p>Why we recommend Shopify is described in our comparison (in Polish) <a href="/blog/shopify-czy-shoper">Shopify or Shoper</a>. Here we deal with the move itself. We rely on Google's and Shopify's documentation, with no promises about rankings.</p>
+<h2 id="skad-spadki">Where post-migration drops come from</h2>
+<p>Shopify has its own fixed URL structure: products are under /products/ and collections under /collections/. Shoper builds URLs differently. According to Shoper's documentation, the default product URL there looks like yourdomain.pl/pl/p/Product-name/36, and a store may also have its own "friendly" URLs, e.g. yourdomain.pl/product-name, set manually or by an app. Neither pattern matches Shopify's URLs. For Google this is a site move with URL changes, even if the domain stays the same.</p>
+<p>If an old product URL returns 404 after the migration, Google eventually removes it from results, and links from other sites lead nowhere. A 301 redirect tells the search engine where the same content now lives.</p>
+<h2 id="przed">Before the migration: list the URLs and data</h2>
+<p>Start with a list of all the old store's URLs. Google advises collecting it from the sitemap, from the list of top-traffic pages and from the store system.</p>
+<ul>
+<li><strong>Sitemap.</strong> Download the old store's sitemap file before you switch it off.</li>
+<li><strong>Search Console.</strong> Export the pages from the performance report. These are the URLs that bring traffic today.</li>
+<li><strong>Products.</strong> According to Shoper's documentation, its CSV export does not include product variants, attributes or promotions. That data has to be moved separately.</li>
+<li><strong>SEO titles and descriptions.</strong> List them together with the URLs. They are what shows in Google results today.</li>
+</ul>
+<h2 id="mapa">The URL map: old URL, new URL</h2>
+<p>The map is a spreadsheet with two columns: the URL in the old store and its equivalent in the new one. Point a product to the same product, a category to the matching collection, a post to a post.</p>
+<p>For discontinued products choose the closest collection. Do not point many old URLs to the home page. Google writes that such a redirect confuses users and may be treated as a soft 404.</p>
+<p>Redirect straight to the final URL. Google recommends avoiding redirect chains: ideally fewer than three hops.</p>
+<h2 id="przekierowania">Redirects in Shopify: what works and what does not</h2>
+<p>Shopify has built-in redirects and a CSV import with the fields "Redirect from" and "Redirect to". A store can have up to 100,000 redirects, and up to 200 million on the Plus plan. Shopify's documentation contains four limits worth knowing before you start:</p>
+<div aria-labelledby="tabela-roznice" class="table-wrap" role="region" tabindex="0">
+<table>
+<caption id="tabela-roznice">Redirect limits in Shopify according to Shopify Help (as of 16 December 2026)</caption>
+<thead>
+<tr><th scope="col">Limit</th><th scope="col">What it means for a migration</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Only from URLs that do not work</th><td>If the old URL still opens some page in the new store, the redirect will not work</td></tr>
+<tr><th scope="row">Blocked path prefixes</th><td>You cannot redirect URLs starting with, among others, /apps, /cart, /orders, /services and /shop</td></tr>
+<tr><th scope="row">A URL ending in .html</th><td>You cannot redirect it to the same URL without .html, because Shopify treats the two as one URL. The limit only applies to such a pair</td></tr>
+<tr><th scope="row">URLs with parameters (with a ? sign)</th><td>According to the documentation they may not work with redirects as expected</td></tr>
+</tbody>
+</table>
+</div>
+<p>Default product URLs in Shoper start with /pl/p/, so they do not fall under the blocked path prefixes. In principle they can be redirected. One caveat: Shopify also applies redirects to language and market subfolders. If the new store has a /pl subfolder, check a few old URLs on a test store before you switch the domain.</p>
+<p>This cannot be settled from the documentation alone. Before a migration we list the old store's URL patterns and test one URL from each pattern.</p>
+<h2 id="dzien">Switch-over day</h2>
+<p>The order we stick to:</p>
+<ul>
+<li><strong>The store is ready before the domain changes.</strong> Products, collections, pages and content are in Shopify before the domain starts pointing to it.</li>
+<li><strong>Redirects imported.</strong> The CSV file with the URL map is in the store before the switch.</li>
+<li><strong>Search Console verification.</strong> Google reminds you that verification by HTML file or meta tag must also be present in the new version of the site.</li>
+<li><strong>Test after the switch.</strong> Open the old URLs from the list and check that each leads where it should.</li>
+<li><strong>New sitemap.</strong> Submit it in Search Console.</li>
+</ul>
+<p>The Change of Address tool in Search Console is for moves between domains. When the domain stays the same and only the paths change, it is not used.</p>
+<h2 id="po">The first weeks after the migration</h2>
+<p>Google warns that rankings fluctuate temporarily during a move. On a small or medium site, moving most pages usually takes a few weeks.</p>
+<ul>
+<li>In the indexing report in Search Console, check URLs with a 404 error and add the missing redirects.</li>
+<li>Fix internal links so they lead straight to the new URLs, not through a redirect.</li>
+<li>Leave the redirects for at least a year. Google advises keeping them as long as possible.</li>
+</ul>
+<p>What the store itself costs after the move is worked out in the article <a href="/en/blog/shopify-store-cost-poland">what a Shopify store costs</a>. We carry out migrations as part of our service: <a href="/en/shopify-agency">Shopify agency</a>.</p>
+<h2 id="pytania">Frequently asked questions</h2>
+<h3>Will I lose Google rankings after moving from Shoper to Shopify?</h3>
+<p>You do not have to. Google states that 301 redirects do not cause a loss of PageRank, but warns of temporary ranking fluctuations during a move. Lasting drops usually come from URLs without redirects.</p>
+<h3>How long should I keep 301 redirects?</h3>
+<p>At least a year. Google advises keeping them as long as possible, also for users who have old links.</p>
+<h3>Can I redirect all old URLs to the home page?</h3>
+<p>It is not worth it. Google writes that redirecting many old URLs to one unrelated page may be treated as a soft 404. Each URL should lead to its equivalent.</p>
+<h3>How many redirects can you add in Shopify?</h3>
+<p>Up to 100,000 per store, and up to 200 million on the Shopify Plus plan (Shopify Help, as of 16 December 2026). They can be imported from a CSV file.</p>
+<h3>Do I have to report a change of address in Search Console?</h3>
+<p>No, if the domain stays the same. The Change of Address tool is for moves between domains. When only the paths change, redirects and a new sitemap are enough.</p>
+<section aria-labelledby="zrodla" class="sources">
+<h2 id="zrodla">Sources</h2>
+<ol class="source-list">
+<li><a href="https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes">Google Search Central: site moves with URL changes (as of 15 December 2026)</a></li>
+<li><a href="https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect">Shopify Help Center: creating URL redirects and CSV import (as of 16 December 2026)</a></li>
+<li><a href="https://support.google.com/webmasters/answer/9370220">Search Console: the Change of Address tool</a></li>
+<li><a href="https://www.shoper.pl/learn/artykul/opis-import-eksport-csv">Shoper (in Polish): importing and exporting data with a CSV file (updated 26 June 2026)</a></li>
+<li><a href="https://www.shoper.pl/learn/artykul/zakladka-pozycjonowanie">Shoper (in Polish): the SEO tab, default and friendly product URL (updated 6 July 2026)</a></li>
+<li><a href="https://help.shopify.com/pl/manual/products/import-export/using-csv">Shopify Help Center: CSV files for importing and exporting products</a></li>
+</ol>
+</section>
+<aside aria-label="About the author" class="author-box">
+<img alt="" height="52" loading="lazy" src="/assets/futro/logo-s-96.webp" width="52"/>
+<div>
+<p class="author-name"><a href="/en/about">Maks, Shoprise</a></p>
+<p>Shoprise is a small agency from Poland. We build Shopify stores and company websites and run Google Ads and Meta Ads campaigns. We run e-commerce ourselves, so we write about what we have tested in practice.</p>
+</div>
+</aside>
+</div>
+</div>
+</div>
+</article>
+<section aria-labelledby="related-title" class="section section-soft post-related">
+<div class="wrap">
+<div class="section-head">
+<h2 id="related-title">Read next</h2>
+</div>
+<div class="posts">
+<article class="card post-card">
+<div aria-hidden="true" class="post-cover" style="--cover:var(--mint)">
+<img alt="" decoding="async" height="720" loading="lazy" src="/assets/futro/dymek.webp" width="720"/>
+<span class="post-cover-word">Agent<br/>buys</span>
+<span class="icon-tile"><svg class="ic"><use href="#i-bot"></use></svg></span>
+</div>
+<div class="post-card-body">
+<h3><a href="/blog/zakupy-przez-agentow-ai">Shopping through AI agents: what it changes for online stores in Poland</a></h3>
+<p>An assistant that compares offers and places the order itself is no longer science fiction. What works, where, and how to prepare a store for it.</p>
+<ul class="post-meta" role="list">
+<li><svg aria-hidden="true" class="ic"><use href="#i-calendar"></use></svg><time datetime="2026-10-26">26 October 2026</time></li>
+<li><svg aria-hidden="true" class="ic"><use href="#i-clock"></use></svg>12 min read</li>
+</ul>
+<span aria-hidden="true" class="more">Read <svg class="ic"><use href="#i-arrow"></use></svg></span>
+</div>
+</article>
+<article class="card post-card">
+<div aria-hidden="true" class="post-cover" style="--cover:var(--lilac)">
+<img alt="" decoding="async" height="720" loading="lazy" src="/assets/futro/telefon.webp" width="720"/>
+<span class="post-cover-word">AI<br/>recommends</span>
+<span class="icon-tile"><svg class="ic"><use href="#i-sparkle"></use></svg></span>
+</div>
+<div class="post-card-body">
+<h3><a href="/blog/pozycjonowanie-w-chatgpt">Ranking in ChatGPT and AI Overviews: how to get AI to recommend your company</a></h3>
+<p>What decides whether an AI assistant names your company, and six steps you can take yourself: from robots.txt to product data and reviews.</p>
+<ul class="post-meta" role="list">
+<li><svg aria-hidden="true" class="ic"><use href="#i-calendar"></use></svg><time datetime="2026-10-26">26 October 2026</time></li>
+<li><svg aria-hidden="true" class="ic"><use href="#i-clock"></use></svg>11 min read</li>
+</ul>
+<span aria-hidden="true" class="more">Read <svg class="ic"><use href="#i-arrow"></use></svg></span>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section aria-labelledby="banner-title" class="section section-banner">
+<div class="wrap">
+<div class="banner">
+<h2 id="banner-title"><span>A store that</span> <span>Google and AI can find?</span></h2>
+<div class="banner-row">
+<p>We build stores and websites that are fast, indexed and readable for search engines from day one. We reply within 24 hours, usually the same day.</p>
+<div class="banner-actions">
+<a class="btn btn-primary btn-lg" href="/en/#kontakt">Ask for a free quote</a>
+<a class="btn btn-lg" href="tel:+48730329052"><svg aria-hidden="true" class="ic"><use href="#i-phone"></use></svg>730 329 052</a>
+</div>
+</div>
+<div aria-hidden="true" class="burst banner-burst"><svg viewbox="0 0 100 100"><use href="#i-burst"></use></svg><span>Free<br/>quote</span></div>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-top">
+<div class="footer-brand">
+<a aria-label="Shoprise, home page" class="footer-logo brand" href="/en/"><img alt="" height="64" loading="lazy" src="/assets/futro/logo-s-192.webp" width="64"/><span>Shoprise</span></a>
+<p>Online stores on Shopify and Shoper, company websites, and Google Ads and Meta Ads campaigns. Based near Wieruszów, working with companies across Poland.</p>
+</div>
+<a class="btn btn-primary" href="/en/#kontakt">Ask for a free quote <svg aria-hidden="true" class="ic"><use href="#i-arrow"></use></svg></a>
+</div>
+<div class="footer-grid">
+<nav aria-labelledby="footer-oferta" class="footer-card">
+<h2 class="footer-title" id="footer-oferta">Services</h2>
+<ul role="list">
+<li><a href="/en/online-stores">Online stores</a></li>
+<li><a href="/en/websites">Websites</a></li>
+<li><a href="/en/google-ads">Google Ads campaigns</a></li>
+<li><a href="/en/meta-ads">Meta Ads campaigns</a></li>
+<li><a href="/en/shopify-agency">Shopify agency</a></li>
+<li><a href="/en/shopify-agency-furniture">Shopify for furniture stores</a></li>
+<li><a href="/en/online-store-cost">What an online store costs</a></li>
+</ul>
+</nav>
+<nav aria-labelledby="footer-info" class="footer-card">
+<h2 class="footer-title" id="footer-info">Information</h2>
+<ul role="list">
+<li><a href="/en/about">About us</a></li>
+<li><a href="/en/case-study">Case study</a></li>
+<li><a href="/en/blog/">Blog</a></li>
+<li><a href="/en/#uslugi">Store or website?</a></li>
+<li><a href="/en/#proces">How we work</a></li>
+<li><a href="/en/#wycena">Pricing</a></li>
+<li><a href="/en/#faq">FAQ</a></li>
+</ul>
+</nav>
+<div class="footer-card">
+<h2 class="footer-title" id="footer-kontakt">Contact</h2>
+<ul aria-labelledby="footer-kontakt" role="list">
+<li><a href="mailto:biuro@shoprise.pl">biuro@shoprise.pl</a></li>
+<li><a href="tel:+48730329052">+48 730 329 052</a></li>
+<li><a href="/en/#kontakt">Contact form</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<div class="footer-legal"><p>© 2026 Shoprise</p><a href="/polityka-prywatnosci">Privacy policy</a><button class="link-btn" data-consent-open="" type="button">Cookie settings</button></div>
+<a class="to-top" href="#main">Back to top <svg aria-hidden="true" class="ic"><use href="#i-up"></use></svg></a>
+</div>
+</div>
+</footer>
+<nav aria-label="Quick contact" class="quick-bar" data-visible="false">
+<a class="btn" href="tel:+48730329052"><svg aria-hidden="true" class="ic"><use href="#i-phone"></use></svg>Call</a>
+<a class="btn btn-primary" href="/en/#kontakt">Free quote</a>
+</nav>
+<script defer="" src="/script.js?v=20261216-1"></script>
+<script defer="" src="/chat.js?v=20261216-1"></script>
+</body>
+</html>
