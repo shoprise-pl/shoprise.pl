@@ -110,7 +110,7 @@ var SR_EN = (document.documentElement.lang || '').toLowerCase().indexOf('en') ==
      Wczytuje się dopiero po „Akceptuję”; bez zgody nic do Meta nie wysyłamy. Po „Odrzucam” wycofuje zgodę.
      Zdarzenia: PageView (każda strona), Lead (wysłany formularz albo czat), Contact (klik w telefon lub e-mail).
      Zbiór danych: portfolio Meta „Shoprise”. Puste ID = piksel wyłączony. */
-  const META_PIXEL_ID = '';
+  const META_PIXEL_ID = '1487555372795893';
   const loadPixel = () => {
     if (!META_PIXEL_ID) return;
     if (window.fbq) { window.fbq('consent', 'grant'); return; }
